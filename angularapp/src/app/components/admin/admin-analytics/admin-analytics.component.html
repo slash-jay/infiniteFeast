@@ -1,0 +1,147 @@
+<div class="analytics-container">
+  <div class="page-header">
+    <h2>📊 Admin Analytics</h2>
+    <span class="subtitle">Business insights & performance overview</span>
+  </div>
+
+  <div class="loading" *ngIf="loading">Loading analytics...</div>
+
+  <div *ngIf="!loading && totalOrders === 0" class="empty-state">
+    <div class="empty-icon">📦</div>
+    <p>No order data yet. Analytics will appear once orders come in.</p>
+  </div>
+
+  <div *ngIf="!loading && totalOrders > 0" class="analytics-content">
+
+    <!-- KPI Cards -->
+    <div class="kpi-grid">
+      <div class="kpi-card kpi-revenue">
+        <div class="kpi-icon">💰</div>
+        <div class="kpi-body">
+          <span class="kpi-value">₹{{ totalRevenue | number:'1.0-0' }}</span>
+          <span class="kpi-label">Total Revenue</span>
+        </div>
+      </div>
+      <div class="kpi-card kpi-orders">
+        <div class="kpi-icon">📦</div>
+        <div class="kpi-body">
+          <span class="kpi-value">{{ totalOrders }}</span>
+          <span class="kpi-label">Total Orders</span>
+        </div>
+      </div>
+      <div class="kpi-card kpi-avg">
+        <div class="kpi-icon">📈</div>
+        <div class="kpi-body">
+          <span class="kpi-value">₹{{ avgOrderValue | number:'1.0-0' }}</span>
+          <span class="kpi-label">Avg Order Value</span>
+        </div>
+      </div>
+      <div class="kpi-card kpi-menu">
+        <div class="kpi-icon">🍽️</div>
+        <div class="kpi-body">
+          <span class="kpi-value">{{ activeMenuItems }}</span>
+          <span class="kpi-label">Active Menu Items</span>
+        </div>
+      </div>
+      <div class="kpi-card kpi-delivered">
+        <div class="kpi-icon">✅</div>
+        <div class="kpi-body">
+          <span class="kpi-value">{{ deliveredOrders }}</span>
+          <span class="kpi-label">Delivered</span>
+        </div>
+      </div>
+      <div class="kpi-card kpi-rate">
+        <div class="kpi-icon">🎯</div>
+        <div class="kpi-body">
+          <span class="kpi-value">{{ conversionRate }}%</span>
+          <span class="kpi-label">Fulfillment Rate</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Revenue Chart (14 days) -->
+    <div class="chart-card full-width">
+      <h3>📅 Daily Revenue (Last 14 Days)</h3>
+      <div class="revenue-chart">
+        <div class="rev-bar-group" *ngFor="let d of dailyRevenue">
+          <div class="rev-bar-wrapper">
+            <span class="rev-bar-value" *ngIf="d.revenue > 0">₹{{ d.revenue | number:'1.0-0' }}</span>
+            <div class="rev-bar" [style.height]="getBarHeight(d.revenue, maxDailyRevenue)"></div>
+          </div>
+          <span class="rev-bar-label">{{ d.label }}</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <!-- Category Revenue -->
+      <div class="chart-card">
+        <h3>📂 Revenue by Category</h3>
+        <div class="cat-list">
+          <div class="cat-row" *ngFor="let c of categoryRevenue">
+            <div class="cat-info">
+              <span class="cat-dot" [style.background]="c.color"></span>
+              <span class="cat-name">{{ c.category }}</span>
+            </div>
+            <div class="cat-bar-area">
+              <div class="cat-bar-bg">
+                <div class="cat-bar-fill" [style.width]="getBarWidth(c.revenue, maxCategoryRevenue)" [style.background]="c.color"></div>
+              </div>
+            </div>
+            <div class="cat-stats">
+              <span class="cat-revenue">₹{{ c.revenue | number:'1.0-0' }}</span>
+              <span class="cat-percent">{{ c.percent }}%</span>
+            </div>
+          </div>
+          <p *ngIf="categoryRevenue.length === 0" class="no-data">No category data.</p>
+        </div>
+      </div>
+
+      <!-- Order Status Breakdown -->
+      <div class="chart-card">
+        <h3>📋 Order Status Breakdown</h3>
+        <div class="donut-container">
+          <div class="donut-stats">
+            <div class="donut-stat-row" *ngFor="let s of statusData">
+              <span class="stat-color" [style.background]="s.color"></span>
+              <span class="stat-name">{{ s.status }}</span>
+              <span class="stat-count">{{ s.count }}</span>
+              <span class="stat-pct">({{ s.percent }}%)</span>
+            </div>
+          </div>
+          <div class="status-gauge-list">
+            <div class="gauge-item" *ngFor="let s of statusData">
+              <div class="gauge-bar-bg">
+                <div class="gauge-bar-fill" [style.width]="s.percent + '%'" [style.background]="s.color"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Top Selling Items -->
+    <div class="chart-card full-width">
+      <h3>🔥 Top Selling Items</h3>
+      <div class="top-grid">
+        <div class="top-card" *ngFor="let item of topItems; let i = index">
+          <div class="top-rank-badge" [class.gold]="i===0" [class.silver]="i===1" [class.bronze]="i===2">
+            #{{ i + 1 }}
+          </div>
+          <div class="top-details">
+            <span class="top-name">{{ item.name }}</span>
+            <span class="top-cat" *ngIf="item.category">{{ item.category }}</span>
+          </div>
+          <div class="top-metrics">
+            <span class="top-qty">{{ item.quantity }}× sold</span>
+            <span class="top-rev">₹{{ item.revenue | number:'1.0-0' }}</span>
+          </div>
+          <div class="top-bar-bg">
+            <div class="top-bar-fill" [style.width]="getBarWidth(item.quantity, maxItemQty)"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>

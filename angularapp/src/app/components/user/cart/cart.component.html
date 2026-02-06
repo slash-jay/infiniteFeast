@@ -1,0 +1,99 @@
+<div class="cart-container">
+  <h2>🛒 Your Cart</h2>
+
+  <div class="success-message" *ngIf="orderPlaced">
+    ✅ Order placed successfully! Redirecting to order history...
+  </div>
+  <div class="error-message" *ngIf="errorMessage">{{ errorMessage }}</div>
+
+  <div *ngIf="cartItems.length === 0 && !orderPlaced" class="empty-cart">
+    <p>Your cart is empty.</p>
+    <a routerLink="/user/menu" class="btn-browse">Browse Menu</a>
+  </div>
+
+  <div *ngIf="cartItems.length > 0" class="cart-content">
+    <div class="cart-main">
+      <!-- Cart Items -->
+      <div class="cart-items">
+        <div class="cart-item" *ngFor="let item of cartItems">
+          <div class="item-info">
+            <h4>{{ item.foodItem.name }}</h4>
+            <span class="item-price">₹{{ item.foodItem.price | number:'1.2-2' }} each</span>
+          </div>
+          <div class="quantity-controls">
+            <button class="qty-btn" (click)="decreaseQuantity(item.foodItem.id)">−</button>
+            <span class="qty-value">{{ item.quantity }}</span>
+            <button class="qty-btn" (click)="increaseQuantity(item.foodItem.id)">+</button>
+          </div>
+          <div class="item-total">
+            ₹{{ (item.foodItem.price * item.quantity) | number:'1.2-2' }}
+          </div>
+          <button class="btn-remove" (click)="removeItem(item.foodItem.id)">✕</button>
+        </div>
+      </div>
+
+      <!-- Promo Code Section -->
+      <div class="promo-section">
+        <h4>🎟️ Apply Promo Code</h4>
+        <div class="promo-input-row" *ngIf="!appliedPromo">
+          <input type="text" [(ngModel)]="promoInput" placeholder="Enter promo code"
+                 class="promo-input" (keyup.enter)="applyPromo()">
+          <button class="btn-apply" (click)="applyPromo()">Apply</button>
+        </div>
+        <div class="promo-applied" *ngIf="appliedPromo">
+          <span class="promo-tag">🏷️ {{ appliedPromo.code }} — {{ appliedPromo.discount }}% OFF</span>
+          <button class="btn-remove-promo" (click)="removePromo()">Remove</button>
+        </div>
+        <div class="promo-error" *ngIf="promoError">{{ promoError }}</div>
+        <div class="promo-success" *ngIf="promoSuccess">{{ promoSuccess }}</div>
+
+        <div class="available-coupons">
+          <span class="coupon-header">Available Coupons:</span>
+          <div class="coupon-chip" *ngFor="let p of availablePromos"
+               (click)="promoInput = p.code; applyPromo()">
+            <strong>{{ p.code }}</strong>
+            <span>{{ p.label }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bill Summary -->
+    <div class="cart-summary">
+      <h4>Bill Details</h4>
+      <div class="summary-row">
+        <span>Subtotal</span>
+        <span>₹{{ subtotal | number:'1.2-2' }}</span>
+      </div>
+      <div class="summary-row discount-row" *ngIf="appliedPromo">
+        <span>Discount ({{ appliedPromo.discount }}%)</span>
+        <span class="discount-value">−₹{{ discountAmount | number:'1.2-2' }}</span>
+      </div>
+      <div class="summary-row">
+        <span>GST ({{ GST_RATE }}%)</span>
+        <span>₹{{ gstAmount | number:'1.2-2' }}</span>
+      </div>
+      <div class="summary-row">
+        <span>Service Charge ({{ SERVICE_CHARGE_RATE }}%)</span>
+        <span>₹{{ serviceCharge | number:'1.2-2' }}</span>
+      </div>
+      <div class="summary-row">
+        <span>Delivery Fee</span>
+        <span *ngIf="deliveryFee > 0">₹{{ deliveryFee | number:'1.2-2' }}</span>
+        <span *ngIf="deliveryFee === 0" class="free-delivery">FREE</span>
+      </div>
+      <div class="free-delivery-hint" *ngIf="deliveryFee > 0">
+        Add ₹{{ (FREE_DELIVERY_MIN - subtotal) | number:'1.0-0' }} more for free delivery
+      </div>
+      <div class="summary-divider"></div>
+      <div class="summary-row total-row">
+        <span>Grand Total</span>
+        <span class="total-price">₹{{ grandTotal | number:'1.2-2' }}</span>
+      </div>
+      <div class="tax-note">* Inclusive of all taxes and charges</div>
+      <button class="btn-order" [disabled]="loading" (click)="placeOrder()">
+        {{ loading ? 'Placing Order...' : 'Place Order — ₹' + (grandTotal | number:'1.2-2') }}
+      </button>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,92 @@
+<div class="dashboard-container">
+  <div class="dashboard-header">
+    <div>
+      <h2>🏠 Admin Dashboard</h2>
+      <span class="header-subtitle">Manage your restaurant at a glance</span>
+    </div>
+    <div class="header-actions">
+      <a routerLink="/admin/analytics" class="btn-analytics">📊 Analytics</a>
+      <a routerLink="/admin/add-food" class="btn-add">+ Add Food Item</a>
+    </div>
+  </div>
+
+  <!-- Quick Stats -->
+  <div class="quick-stats">
+    <div class="stat-card stat-items">
+      <span class="stat-icon">🍽️</span>
+      <div class="stat-body">
+        <span class="stat-value">{{ totalItems }}</span>
+        <span class="stat-label">Menu Items</span>
+      </div>
+    </div>
+    <div class="stat-card stat-available">
+      <span class="stat-icon">✅</span>
+      <div class="stat-body">
+        <span class="stat-value">{{ availableItems }}</span>
+        <span class="stat-label">Available</span>
+      </div>
+    </div>
+    <div class="stat-card stat-orders">
+      <span class="stat-icon">📦</span>
+      <div class="stat-body">
+        <span class="stat-value">{{ totalOrders }}</span>
+        <span class="stat-label">Total Orders</span>
+      </div>
+    </div>
+    <div class="stat-card stat-pending">
+      <span class="stat-icon">⏳</span>
+      <div class="stat-body">
+        <span class="stat-value">{{ pendingOrders }}</span>
+        <span class="stat-label">Active Orders</span>
+      </div>
+    </div>
+    <div class="stat-card stat-revenue">
+      <span class="stat-icon">💰</span>
+      <div class="stat-body">
+        <span class="stat-value">₹{{ todayRevenue | number:'1.0-0' }}</span>
+        <span class="stat-label">Today's Revenue</span>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="section-title">📋 Food Items</h3>
+  <div class="success-message" *ngIf="successMessage">{{ successMessage }}</div>
+
+  <div class="loading" *ngIf="loading">Loading food items...</div>
+
+  <div class="food-table" *ngIf="!loading">
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Category</th>
+          <th>Price</th>
+          <th>Available</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let item of foodItems">
+          <td>{{ item.id }}</td>
+          <td>{{ item.name }}</td>
+          <td>{{ item.category }}</td>
+          <td>₹{{ item.price | number:'1.2-2' }}</td>
+          <td>
+            <span class="badge" [class.available]="item.available" [class.unavailable]="!item.available">
+              {{ item.available ? 'Available' : 'Unavailable' }}
+            </span>
+          </td>
+          <td class="actions">
+            <button class="btn-toggle" (click)="toggleAvailability(item)">
+              {{ item.available ? 'Disable' : 'Enable' }}
+            </button>
+            <a [routerLink]="['/admin/edit-food', item.id]" class="btn-edit">Edit</a>
+            <button class="btn-delete" (click)="deleteItem(item.id!)">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p *ngIf="foodItems.length === 0" class="empty">No food items found. Add one!</p>
+  </div>
+</div>

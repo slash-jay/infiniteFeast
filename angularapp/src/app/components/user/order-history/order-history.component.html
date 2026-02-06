@@ -1,0 +1,29 @@
+<div class="orders-container">
+  <h2>📋 My Orders</h2>
+  <div class="loading" *ngIf="loading">Loading your orders...</div>
+
+  <div *ngIf="!loading" class="orders-list">
+    <div class="order-card" *ngFor="let order of orders">
+      <div class="order-header">
+        <strong>Order #{{ order.id }}</strong>
+        <span class="status-badge" [ngClass]="getStatusClass(order.status)">{{ order.status }}</span>
+      </div>
+      <div class="order-items">
+        <div class="order-item" *ngFor="let item of order.items">
+          <span>{{ item.foodItemName }} × {{ item.quantity }}</span>
+          <span>₹{{ item.price | number:'1.2-2' }}</span>
+        </div>
+      </div>
+      <div class="order-footer">
+        <span class="order-total">Total: ₹{{ order.totalPrice | number:'1.2-2' }}</span>
+        <span class="order-date">{{ order.createdAt | date:'medium' }}</span>
+        <button class="btn-cancel" *ngIf="canCancel(order.status)"
+                [disabled]="cancellingId === order.id"
+                (click)="cancelOrder(order.id)">
+          {{ cancellingId === order.id ? 'Cancelling...' : '✕ Cancel Order' }}
+        </button>
+      </div>
+    </div>
+    <p *ngIf="orders.length === 0" class="empty">You haven't placed any orders yet.</p>
+  </div>
+</div>

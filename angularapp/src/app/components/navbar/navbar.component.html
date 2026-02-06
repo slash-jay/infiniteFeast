@@ -1,0 +1,28 @@
+<nav class="navbar" *ngIf="currentUser">
+  <div class="nav-brand">
+    <a routerLink="/" class="brand-link">🍽️ FoodOrder</a>
+  </div>
+  <div class="nav-links">
+    <!-- Admin Links -->
+    <ng-container *ngIf="isAdmin">
+      <a routerLink="/admin/dashboard" class="nav-link">Dashboard</a>
+      <a routerLink="/admin/add-food" class="nav-link">Add Food</a>
+      <a routerLink="/admin/orders" class="nav-link">Orders</a>
+      <a routerLink="/admin/analytics" class="nav-link">📊 Analytics</a>
+    </ng-container>
+    <!-- User Links -->
+    <ng-container *ngIf="!isAdmin">
+      <a routerLink="/user/menu" class="nav-link">Menu</a>
+      <a routerLink="/user/cart" class="nav-link cart-link">
+        🛒 Cart
+        <span class="cart-badge" *ngIf="cartCount > 0">{{ cartCount }}</span>
+      </a>
+      <a routerLink="/user/orders" class="nav-link">My Orders</a>
+      <a routerLink="/user/metrics" class="nav-link">📊 Metrics</a>
+    </ng-container>
+  </div>
+  <div class="nav-user">
+    <span class="user-info">{{ currentUser.username }} ({{ currentUser.role }})</span>
+    <button class="btn-logout" (click)="logout()">Logout</button>
+  </div>
+</nav>

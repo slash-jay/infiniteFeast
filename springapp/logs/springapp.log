@@ -1,0 +1,1277 @@
+2026-02-06 14:13:30.895 [restartedMain] INFO  com.example.springapp.SpringappApplication - Starting SpringappApplication using Java 17.0.16 with PID 22448 (C:\Users\10835170\Desktop\PuneHackathon\BeingInfinite\springapp\target\classes started by 10835170 in C:\Users\10835170\Desktop\PuneHackathon\BeingInfinite\springapp)
+2026-02-06 14:13:30.897 [restartedMain] DEBUG com.example.springapp.SpringappApplication - Running with Spring Boot v4.0.2, Spring v7.0.3
+2026-02-06 14:13:30.897 [restartedMain] INFO  com.example.springapp.SpringappApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-06 14:13:31.141 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-06 14:13:31.149 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 16 ms. Found 3 JPA repository interfaces.
+2026-02-06 14:13:31.296 [restartedMain] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-02-06 14:13:31.301 [restartedMain] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-06 14:13:31.301 [restartedMain] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-02-06 14:13:31.334 [restartedMain] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 435 ms
+2026-02-06 14:13:31.361 [restartedMain] DEBUG c.example.springapp.config.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+2026-02-06 14:13:31.395 [restartedMain] INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-02-06 14:13:31.448 [restartedMain] INFO  o.s.o.j.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-06 14:13:31.450 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-8 - Starting...
+2026-02-06 14:13:31.452 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-8 - Added connection conn87: url=jdbc:h2:mem:restaurantdb user=SA
+2026-02-06 14:13:31.452 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-8 - Start completed.
+2026-02-06 14:13:31.452 [restartedMain] INFO  org.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:restaurantdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: RESTAURANTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-06 14:13:31.527 [restartedMain] INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-06 14:13:31.547 [restartedMain] INFO  o.s.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-06 14:13:31.732 [restartedMain] WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-06 14:13:31.784 [restartedMain] WARN  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-02-06 14:13:32.046 [restartedMain] INFO  o.s.b.h.autoconfigure.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:restaurantdb'
+2026-02-06 14:13:32.071 [restartedMain] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-02-06 14:13:32.076 [restartedMain] INFO  com.example.springapp.SpringappApplication - Started SpringappApplication in 1.242 seconds (process running for 4055.396)
+2026-02-06 14:13:32.077 [restartedMain] INFO  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2026-02-06 14:13:49.851 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-06 14:13:49.852 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-02-06 14:13:49.859 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 5 ms
+2026-02-06 14:13:49.871 [http-nio-8080-exec-2] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:13:49.882 [http-nio-8080-exec-2] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:13:49.893 [http-nio-8080-exec-2] DEBUG com.example.springapp.controller.OrderController - Returned 0 total orders
+2026-02-06 14:13:50.042 [http-nio-8080-exec-6] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user2, role: USER, URI: /api/fooditems
+2026-02-06 14:13:50.044 [http-nio-8080-exec-6] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:13:50.045 [http-nio-8080-exec-6] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:13:50.059 [http-nio-8080-exec-6] DEBUG com.example.springapp.service.FoodItemService - Found 0 available food items
+2026-02-06 14:13:50.060 [http-nio-8080-exec-6] DEBUG c.example.springapp.controller.FoodItemController - Returned 0 available food items
+2026-02-06 14:13:50.091 [http-nio-8080-exec-9] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:13:50.093 [http-nio-8080-exec-9] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:13:50.094 [http-nio-8080-exec-9] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:13:50.106 [http-nio-8080-exec-9] WARN  c.e.springapp.exception.GlobalExceptionHandler - Resource not found: User not found
+2026-02-06 14:13:50.111 [http-nio-8080-exec-9] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.example.springapp.exception.ResourceNotFoundException: User not found]
+2026-02-06 14:13:50.116 [http-nio-8080-exec-10] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user2, role: USER, URI: /api/orders/my
+2026-02-06 14:13:50.118 [http-nio-8080-exec-10] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user2
+2026-02-06 14:13:50.124 [http-nio-8080-exec-10] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user2
+2026-02-06 14:13:50.127 [http-nio-8080-exec-10] WARN  c.e.springapp.exception.GlobalExceptionHandler - Resource not found: User not found
+2026-02-06 14:13:50.129 [http-nio-8080-exec-10] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.example.springapp.exception.ResourceNotFoundException: User not found]
+2026-02-06 14:14:13.895 [http-nio-8080-exec-4] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:14:13.897 [http-nio-8080-exec-4] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:14:13.899 [http-nio-8080-exec-4] DEBUG com.example.springapp.controller.OrderController - Returned 0 total orders
+2026-02-06 14:14:14.083 [http-nio-8080-exec-1] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user2, role: USER, URI: /api/fooditems
+2026-02-06 14:14:14.088 [http-nio-8080-exec-1] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:14:14.090 [http-nio-8080-exec-1] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:14:14.091 [http-nio-8080-exec-1] DEBUG com.example.springapp.service.FoodItemService - Found 0 available food items
+2026-02-06 14:14:14.095 [http-nio-8080-exec-1] DEBUG c.example.springapp.controller.FoodItemController - Returned 0 available food items
+2026-02-06 14:14:14.146 [http-nio-8080-exec-3] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:14:14.148 [http-nio-8080-exec-3] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:14:14.148 [http-nio-8080-exec-3] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:14:14.152 [http-nio-8080-exec-3] WARN  c.e.springapp.exception.GlobalExceptionHandler - Resource not found: User not found
+2026-02-06 14:14:14.155 [http-nio-8080-exec-3] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.example.springapp.exception.ResourceNotFoundException: User not found]
+2026-02-06 14:14:14.285 [http-nio-8080-exec-6] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user2, role: USER, URI: /api/orders/my
+2026-02-06 14:14:14.288 [http-nio-8080-exec-6] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user2
+2026-02-06 14:14:14.292 [http-nio-8080-exec-6] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user2
+2026-02-06 14:14:14.299 [http-nio-8080-exec-6] WARN  c.e.springapp.exception.GlobalExceptionHandler - Resource not found: User not found
+2026-02-06 14:14:14.301 [http-nio-8080-exec-6] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.example.springapp.exception.ResourceNotFoundException: User not found]
+2026-02-06 14:14:27.491 [http-nio-8080-exec-9] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:14:27.497 [http-nio-8080-exec-9] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:14:27.499 [http-nio-8080-exec-9] DEBUG com.example.springapp.controller.OrderController - Returned 0 total orders
+2026-02-06 14:14:27.622 [http-nio-8080-exec-8] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:14:27.628 [http-nio-8080-exec-8] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:14:27.632 [http-nio-8080-exec-8] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:14:27.634 [http-nio-8080-exec-8] WARN  c.e.springapp.exception.GlobalExceptionHandler - Resource not found: User not found
+2026-02-06 14:14:27.638 [http-nio-8080-exec-8] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.example.springapp.exception.ResourceNotFoundException: User not found]
+2026-02-06 14:14:27.768 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user2, role: USER, URI: /api/fooditems
+2026-02-06 14:14:27.769 [http-nio-8080-exec-7] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:14:27.776 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:14:27.778 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.FoodItemService - Found 0 available food items
+2026-02-06 14:14:27.779 [http-nio-8080-exec-7] DEBUG c.example.springapp.controller.FoodItemController - Returned 0 available food items
+2026-02-06 14:14:27.847 [http-nio-8080-exec-1] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user2, role: USER, URI: /api/orders/my
+2026-02-06 14:14:27.850 [http-nio-8080-exec-1] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user2
+2026-02-06 14:14:27.850 [http-nio-8080-exec-1] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user2
+2026-02-06 14:14:27.856 [http-nio-8080-exec-1] WARN  c.e.springapp.exception.GlobalExceptionHandler - Resource not found: User not found
+2026-02-06 14:14:27.859 [http-nio-8080-exec-1] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.example.springapp.exception.ResourceNotFoundException: User not found]
+2026-02-06 14:14:35.747 [http-nio-8080-exec-3] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user2, role: USER, URI: /api/fooditems
+2026-02-06 14:14:35.751 [http-nio-8080-exec-3] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:14:35.751 [http-nio-8080-exec-3] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:14:35.753 [http-nio-8080-exec-3] DEBUG com.example.springapp.service.FoodItemService - Found 0 available food items
+2026-02-06 14:14:35.753 [http-nio-8080-exec-3] DEBUG c.example.springapp.controller.FoodItemController - Returned 0 available food items
+2026-02-06 14:14:36.065 [http-nio-8080-exec-9] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:14:36.067 [http-nio-8080-exec-10] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user2, role: USER, URI: /api/orders/my
+2026-02-06 14:14:36.069 [http-nio-8080-exec-9] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:14:36.070 [http-nio-8080-exec-10] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user2
+2026-02-06 14:14:36.070 [http-nio-8080-exec-10] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user2
+2026-02-06 14:14:36.072 [http-nio-8080-exec-9] DEBUG com.example.springapp.controller.OrderController - Returned 0 total orders
+2026-02-06 14:14:36.083 [http-nio-8080-exec-10] WARN  c.e.springapp.exception.GlobalExceptionHandler - Resource not found: User not found
+2026-02-06 14:14:36.085 [http-nio-8080-exec-10] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.example.springapp.exception.ResourceNotFoundException: User not found]
+2026-02-06 14:14:36.156 [http-nio-8080-exec-8] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:14:36.161 [http-nio-8080-exec-8] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:14:36.162 [http-nio-8080-exec-8] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:14:36.165 [http-nio-8080-exec-8] WARN  c.e.springapp.exception.GlobalExceptionHandler - Resource not found: User not found
+2026-02-06 14:14:36.167 [http-nio-8080-exec-8] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.example.springapp.exception.ResourceNotFoundException: User not found]
+2026-02-06 14:18:57.977 [http-nio-8080-exec-2] INFO  org.apache.tomcat.util.http.parser.Cookie - A cookie header was received [${jndi:dns://MDEDiscoverycc66155a32Cookie-8080}] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+2026-02-06 14:18:59.197 [http-nio-8080-exec-3] INFO  org.apache.coyote.http11.Http11Processor - Error parsing HTTP request header
+ Note: further occurrences of HTTP request parsing errors will be logged at DEBUG level.
+java.lang.IllegalArgumentException: Invalid character found in the request target [/js/?${jndi:dns://MDEDiscoverycc66155a32SeenInTheWildGet-8080} ]. The valid characters are defined in RFC 7230 and RFC 3986
+	at org.apache.coyote.http11.Http11InputBuffer.parseRequestLine(Http11InputBuffer.java:466) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:270) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+2026-02-06 14:19:00.874 [http-nio-8080-exec-3] INFO  org.apache.coyote.http11.Http11Processor - Error parsing HTTP request header
+ Note: further occurrences of HTTP request parsing errors will be logged at DEBUG level.
+java.lang.IllegalArgumentException: Invalid character found in the request target [/struts2-showcase/${jndi:dns://MDEDiscoverycc66155a32ApacheStruts2-8080} ]. The valid characters are defined in RFC 7230 and RFC 3986
+	at org.apache.coyote.http11.Http11InputBuffer.parseRequestLine(Http11InputBuffer.java:474) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:270) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+2026-02-06 14:19:00.884 [http-nio-8080-exec-4] INFO  org.apache.coyote.http11.Http11Processor - Error parsing HTTP request header
+ Note: further occurrences of HTTP request parsing errors will be logged at DEBUG level.
+java.lang.IllegalArgumentException: Invalid character found in the request target [/analytics/telemetry/ph/api/hyper/send?_c=${jndi:dns://MDEDiscoverycc66155a32VMwarevCenter-8080}&i=test ]. The valid characters are defined in RFC 7230 and RFC 3986
+	at org.apache.coyote.http11.Http11InputBuffer.parseRequestLine(Http11InputBuffer.java:466) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:270) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+2026-02-06 14:19:03.980 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-06 14:19:04.170 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-02-06 14:19:04.179 [SpringApplicationShutdownHook] INFO  o.s.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-06 14:19:04.179 [SpringApplicationShutdownHook] WARN  o.s.beans.factory.support.DisposableBeanAdapter - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-240]
+2026-02-06 14:19:04.179 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-8 - Shutdown initiated...
+2026-02-06 14:19:04.181 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-8 - Shutdown completed.
+2026-02-06 14:23:46.157 [restartedMain] INFO  com.example.springapp.SpringappApplication - Starting SpringappApplication using Java 17.0.16 with PID 5504 (C:\Users\10835170\Desktop\PuneHackathon\BeingInfinite\springapp\target\classes started by 10835170 in C:\Users\10835170\Desktop\PuneHackathon\BeingInfinite\springapp)
+2026-02-06 14:23:46.162 [restartedMain] DEBUG com.example.springapp.SpringappApplication - Running with Spring Boot v4.0.2, Spring v7.0.3
+2026-02-06 14:23:46.164 [restartedMain] INFO  com.example.springapp.SpringappApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-06 14:23:46.251 [restartedMain] INFO  o.s.b.d.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-06 14:23:46.252 [restartedMain] INFO  o.s.b.d.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-02-06 14:23:47.140 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-06 14:23:47.204 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 52 ms. Found 3 JPA repository interfaces.
+2026-02-06 14:23:47.885 [restartedMain] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-02-06 14:23:47.901 [restartedMain] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-06 14:23:47.901 [restartedMain] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-02-06 14:23:47.965 [restartedMain] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1712 ms
+2026-02-06 14:23:48.038 [restartedMain] DEBUG c.example.springapp.config.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+2026-02-06 14:23:48.165 [restartedMain] INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-02-06 14:23:48.239 [restartedMain] INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.1.Final
+2026-02-06 14:23:48.755 [restartedMain] INFO  o.s.o.j.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-06 14:23:48.794 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-02-06 14:23:48.965 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:restaurantdb user=SA
+2026-02-06 14:23:48.970 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-02-06 14:23:49.037 [restartedMain] INFO  org.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:restaurantdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: RESTAURANTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-06 14:23:50.059 [restartedMain] INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-06 14:23:50.130 [restartedMain] INFO  o.s.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-06 14:23:50.246 [restartedMain] INFO  o.s.d.jpa.repository.query.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-02-06 14:23:50.657 [restartedMain] WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-06 14:23:50.748 [restartedMain] WARN  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-02-06 14:23:51.502 [restartedMain] INFO  o.s.b.h.autoconfigure.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:restaurantdb'
+2026-02-06 14:23:51.589 [restartedMain] INFO  org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-02-06 14:23:51.601 [restartedMain] INFO  com.example.springapp.SpringappApplication - Started SpringappApplication in 6.036 seconds (process running for 6.575)
+2026-02-06 14:24:53.007 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-06 14:24:53.007 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-02-06 14:24:53.007 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2026-02-06 14:24:53.329 [http-nio-8080-exec-4] INFO  com.example.springapp.controller.AuthController - Registration request received for username: user1
+2026-02-06 14:24:53.329 [http-nio-8080-exec-4] INFO  com.example.springapp.service.UserService - Registering new user: user1, email: user1@gmail.com
+2026-02-06 14:24:53.979 [http-nio-8080-exec-4] INFO  com.example.springapp.service.UserService - User registered successfully: user1, role: USER
+2026-02-06 14:24:54.129 [http-nio-8080-exec-4] INFO  com.example.springapp.controller.AuthController - Registration successful for username: user1, role: USER
+2026-02-06 14:24:54.354 [http-nio-8080-exec-2] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/fooditems
+2026-02-06 14:24:54.358 [http-nio-8080-exec-2] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:24:54.359 [http-nio-8080-exec-2] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:24:54.390 [http-nio-8080-exec-2] DEBUG com.example.springapp.service.FoodItemService - Found 0 available food items
+2026-02-06 14:24:54.390 [http-nio-8080-exec-2] DEBUG c.example.springapp.controller.FoodItemController - Returned 0 available food items
+2026-02-06 14:24:54.425 [http-nio-8080-exec-6] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:24:54.430 [http-nio-8080-exec-6] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:24:54.433 [http-nio-8080-exec-6] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:24:54.473 [http-nio-8080-exec-6] DEBUG com.example.springapp.controller.OrderController - Returned 0 orders for user: user1
+2026-02-06 14:25:00.487 [http-nio-8080-exec-8] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:25:00.490 [http-nio-8080-exec-8] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:25:00.491 [http-nio-8080-exec-8] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:25:00.494 [http-nio-8080-exec-8] DEBUG com.example.springapp.controller.OrderController - Returned 0 orders for user: user1
+2026-02-06 14:25:02.264 [http-nio-8080-exec-10] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/fooditems
+2026-02-06 14:25:02.270 [http-nio-8080-exec-10] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:25:02.271 [http-nio-8080-exec-10] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:25:02.272 [http-nio-8080-exec-10] DEBUG com.example.springapp.service.FoodItemService - Found 0 available food items
+2026-02-06 14:25:02.273 [http-nio-8080-exec-10] DEBUG c.example.springapp.controller.FoodItemController - Returned 0 available food items
+2026-02-06 14:25:02.286 [http-nio-8080-exec-1] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:25:02.288 [http-nio-8080-exec-1] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:25:02.289 [http-nio-8080-exec-1] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:25:02.293 [http-nio-8080-exec-1] DEBUG com.example.springapp.controller.OrderController - Returned 0 orders for user: user1
+2026-02-06 14:25:30.528 [http-nio-8080-exec-3] INFO  com.example.springapp.controller.AuthController - Registration request received for username: admin
+2026-02-06 14:25:30.530 [http-nio-8080-exec-3] INFO  com.example.springapp.service.UserService - Registering new user: admin, email: admin@gmail.com
+2026-02-06 14:25:30.650 [http-nio-8080-exec-3] INFO  com.example.springapp.service.UserService - User registered successfully: admin, role: ADMIN
+2026-02-06 14:25:30.650 [http-nio-8080-exec-3] INFO  com.example.springapp.controller.AuthController - Registration successful for username: admin, role: ADMIN
+2026-02-06 14:25:30.768 [http-nio-8080-exec-9] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:25:30.779 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:25:30.795 [http-nio-8080-exec-7] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:25:30.795 [http-nio-8080-exec-9] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:25:30.795 [http-nio-8080-exec-9] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:25:30.809 [http-nio-8080-exec-7] DEBUG com.example.springapp.controller.OrderController - Returned 0 total orders
+2026-02-06 14:25:30.842 [http-nio-8080-exec-9] DEBUG com.example.springapp.service.FoodItemService - Found 0 total food items
+2026-02-06 14:25:30.842 [http-nio-8080-exec-9] DEBUG c.example.springapp.controller.FoodItemController - Returned 0 total food items
+2026-02-06 14:26:14.052 [http-nio-8080-exec-5] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems
+2026-02-06 14:26:14.081 [http-nio-8080-exec-5] INFO  c.example.springapp.controller.FoodItemController - Creating new food item: Biryani
+2026-02-06 14:26:14.081 [http-nio-8080-exec-5] INFO  com.example.springapp.service.FoodItemService - Creating food item: name=Biryani, price=250.0, category=Biryani
+2026-02-06 14:26:14.089 [http-nio-8080-exec-5] WARN  org.hibernate.orm.jdbc.error - HHH000247: ErrorCode: 22001, SQLState: 22001
+2026-02-06 14:26:14.089 [http-nio-8080-exec-5] WARN  org.hibernate.orm.jdbc.error - Value too long for column "IMAGE_URL CHARACTER VARYING(255)": "'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYP... (12743)"; SQL statement:
+insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default) [22001-240]
+2026-02-06 14:26:14.097 [http-nio-8080-exec-5] ERROR c.e.springapp.exception.GlobalExceptionHandler - Unhandled runtime exception: could not execute statement [Value too long for column "IMAGE_URL CHARACTER VARYING(255)": "'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYP... (12743)"; SQL statement:
+insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default) [22001-240]] [insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default)]; SQL [insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default)]
+org.springframework.dao.DataIntegrityViolationException: could not execute statement [Value too long for column "IMAGE_URL CHARACTER VARYING(255)": "'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYP... (12743)"; SQL statement:
+insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default) [22001-240]] [insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default)]; SQL [insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default)]
+	at org.springframework.orm.jpa.hibernate.HibernateExceptionTranslator.convertHibernateAccessException(HibernateExceptionTranslator.java:172)
+	at org.springframework.orm.jpa.hibernate.HibernateExceptionTranslator.convertHibernateAccessException(HibernateExceptionTranslator.java:131)
+	at org.springframework.orm.jpa.hibernate.HibernateExceptionTranslator.translateExceptionIfPossible(HibernateExceptionTranslator.java:105)
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.translateExceptionIfPossible(HibernateJpaDialect.java:199)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.translateExceptionIfPossible(AbstractEntityManagerFactoryBean.java:556)
+	at org.springframework.dao.support.ChainedPersistenceExceptionTranslator.translateExceptionIfPossible(ChainedPersistenceExceptionTranslator.java:61)
+	at org.springframework.dao.support.DataAccessUtils.translateIfNecessary(DataAccessUtils.java:346)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:157)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:166)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:222)
+	at jdk.proxy4/jdk.proxy4.$Proxy159.save(Unknown Source)
+	at com.example.springapp.service.FoodItemService.createFoodItem(FoodItemService.java:61)
+	at com.example.springapp.controller.FoodItemController.createFoodItem(FoodItemController.java:61)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158)
+	at org.springframework.security.authorization.method.AuthorizationManagerBeforeMethodInterceptor.proceed(AuthorizationManagerBeforeMethodInterceptor.java:271)
+	at org.springframework.security.authorization.method.AuthorizationManagerBeforeMethodInterceptor.attemptAuthorization(AuthorizationManagerBeforeMethodInterceptor.java:266)
+	at org.springframework.security.authorization.method.AuthorizationManagerBeforeMethodInterceptor.invoke(AuthorizationManagerBeforeMethodInterceptor.java:197)
+	at org.springframework.security.config.annotation.method.configuration.DeferringMethodInterceptor.invoke(DeferringMethodInterceptor.java:44)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:719)
+	at com.example.springapp.controller.FoodItemController$$SpringCGLIB$$0.createFoodItem(<generated>)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:653)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:723)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:371)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at com.example.springapp.config.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:61)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.hibernate.exception.DataException: could not execute statement [Value too long for column "IMAGE_URL CHARACTER VARYING(255)": "'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYP... (12743)"; SQL statement:
+insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default) [22001-240]] [insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default)]
+	at org.hibernate.exception.internal.SQLExceptionTypeDelegate.convert(SQLExceptionTypeDelegate.java:53)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:34)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:115)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:184)
+	at org.hibernate.id.insert.GetGeneratedKeysDelegate.performMutation(GetGeneratedKeysDelegate.java:103)
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorSingleNonBatched.performNonBatchedOperations(MutationExecutorSingleNonBatched.java:45)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:66)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:55)
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.doStaticInserts(InsertCoordinatorStandard.java:180)
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.coordinateInsert(InsertCoordinatorStandard.java:120)
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.insert(InsertCoordinatorStandard.java:84)
+	at org.hibernate.action.internal.EntityIdentityInsertAction.execute(EntityIdentityInsertAction.java:85)
+	at org.hibernate.engine.spi.ActionQueue.execute(ActionQueue.java:667)
+	at org.hibernate.engine.spi.ActionQueue.addResolvedEntityInsertAction(ActionQueue.java:291)
+	at org.hibernate.engine.spi.ActionQueue.addInsertAction(ActionQueue.java:270)
+	at org.hibernate.engine.spi.ActionQueue.addAction(ActionQueue.java:322)
+	at org.hibernate.event.internal.AbstractSaveEventListener.addInsertAction(AbstractSaveEventListener.java:371)
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSaveOrReplicate(AbstractSaveEventListener.java:285)
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSave(AbstractSaveEventListener.java:215)
+	at org.hibernate.event.internal.AbstractSaveEventListener.saveWithGeneratedId(AbstractSaveEventListener.java:133)
+	at org.hibernate.event.internal.DefaultPersistEventListener.entityIsTransient(DefaultPersistEventListener.java:145)
+	at org.hibernate.event.internal.DefaultPersistEventListener.persist(DefaultPersistEventListener.java:89)
+	at org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:73)
+	at org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:49)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:138)
+	at org.hibernate.internal.SessionImpl.firePersist(SessionImpl.java:689)
+	at org.hibernate.internal.SessionImpl.persist(SessionImpl.java:672)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.orm.jpa.ExtendedEntityManagerCreator$ExtendedEntityManagerInvocationHandler.invoke(ExtendedEntityManagerCreator.java:362)
+	at jdk.proxy4/jdk.proxy4.$Proxy144.persist(Unknown Source)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.orm.jpa.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler.invoke(SharedEntityManagerCreator.java:317)
+	at jdk.proxy4/jdk.proxy4.$Proxy144.persist(Unknown Source)
+	at org.springframework.data.jpa.repository.support.SimpleJpaRepository.save(SimpleJpaRepository.java:664)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker$RepositoryFragmentMethodInvoker.lambda$new$0(RepositoryMethodInvoker.java:278)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.doInvoke(RepositoryMethodInvoker.java:169)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.invoke(RepositoryMethodInvoker.java:158)
+	at org.springframework.data.repository.core.support.RepositoryComposition$RepositoryFragments.invoke(RepositoryComposition.java:545)
+	at org.springframework.data.repository.core.support.RepositoryComposition.invoke(RepositoryComposition.java:290)
+	at org.springframework.data.repository.core.support.RepositoryFactorySupport$ImplementationMethodExecutionInterceptor.invoke(RepositoryFactorySupport.java:690)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.doInvoke(QueryExecutorMethodInterceptor.java:171)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.invoke(QueryExecutorMethodInterceptor.java:146)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.data.projection.DefaultMethodInvokingMethodInterceptor.invoke(DefaultMethodInvokingMethodInterceptor.java:69)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:133)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:371)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:130)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:135)
+	... 117 common frames omitted
+Caused by: org.h2.jdbc.JdbcSQLDataException: Value too long for column "IMAGE_URL CHARACTER VARYING(255)": "'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYP... (12743)"; SQL statement:
+insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default) [22001-240]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:518)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at org.h2.message.DbException.get(DbException.java:223)
+	at org.h2.message.DbException.getValueTooLongException(DbException.java:334)
+	at org.h2.value.Value.getValueTooLongException(Value.java:2617)
+	at org.h2.value.Value.convertToVarchar(Value.java:1292)
+	at org.h2.value.Value.convertTo(Value.java:1148)
+	at org.h2.value.Value.convertForAssignTo(Value.java:1123)
+	at org.h2.table.Column.validateConvertUpdateSequence(Column.java:410)
+	at org.h2.table.Table.convertInsertRow(Table.java:948)
+	at org.h2.command.dml.Insert.insertRows(Insert.java:167)
+	at org.h2.command.dml.Insert.update(Insert.java:135)
+	at org.h2.command.CommandContainer.executeUpdateWithGeneratedKeys(CommandContainer.java:212)
+	at org.h2.command.CommandContainer.update(CommandContainer.java:133)
+	at org.h2.command.Command.executeUpdate(Command.java:306)
+	at org.h2.command.Command.executeUpdate(Command.java:250)
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdateInternal(JdbcPreparedStatement.java:213)
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdate(JdbcPreparedStatement.java:172)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:181)
+	... 175 common frames omitted
+2026-02-06 14:26:14.139 [http-nio-8080-exec-5] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.dao.DataIntegrityViolationException: could not execute statement [Value too long for column "IMAGE_URL CHARACTER VARYING(255)": "'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYP... (12743)"; SQL statement:<EOL>insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default) [22001-240]] [insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default)]; SQL [insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default)]]
+2026-02-06 14:26:31.981 [http-nio-8080-exec-4] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems
+2026-02-06 14:26:31.986 [http-nio-8080-exec-4] INFO  c.example.springapp.controller.FoodItemController - Creating new food item: Biryani
+2026-02-06 14:26:31.986 [http-nio-8080-exec-4] INFO  com.example.springapp.service.FoodItemService - Creating food item: name=Biryani, price=250.0, category=Biryani
+2026-02-06 14:26:31.988 [http-nio-8080-exec-4] WARN  org.hibernate.orm.jdbc.error - HHH000247: ErrorCode: 22001, SQLState: 22001
+2026-02-06 14:26:31.989 [http-nio-8080-exec-4] WARN  org.hibernate.orm.jdbc.error - Value too long for column "IMAGE_URL CHARACTER VARYING(255)": "'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYP... (8279)"; SQL statement:
+insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default) [22001-240]
+2026-02-06 14:26:31.992 [http-nio-8080-exec-4] ERROR c.e.springapp.exception.GlobalExceptionHandler - Unhandled runtime exception: could not execute statement [Value too long for column "IMAGE_URL CHARACTER VARYING(255)": "'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYP... (8279)"; SQL statement:
+insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default) [22001-240]] [insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default)]; SQL [insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default)]
+org.springframework.dao.DataIntegrityViolationException: could not execute statement [Value too long for column "IMAGE_URL CHARACTER VARYING(255)": "'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYP... (8279)"; SQL statement:
+insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default) [22001-240]] [insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default)]; SQL [insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default)]
+	at org.springframework.orm.jpa.hibernate.HibernateExceptionTranslator.convertHibernateAccessException(HibernateExceptionTranslator.java:172)
+	at org.springframework.orm.jpa.hibernate.HibernateExceptionTranslator.convertHibernateAccessException(HibernateExceptionTranslator.java:131)
+	at org.springframework.orm.jpa.hibernate.HibernateExceptionTranslator.translateExceptionIfPossible(HibernateExceptionTranslator.java:105)
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.translateExceptionIfPossible(HibernateJpaDialect.java:199)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.translateExceptionIfPossible(AbstractEntityManagerFactoryBean.java:556)
+	at org.springframework.dao.support.ChainedPersistenceExceptionTranslator.translateExceptionIfPossible(ChainedPersistenceExceptionTranslator.java:61)
+	at org.springframework.dao.support.DataAccessUtils.translateIfNecessary(DataAccessUtils.java:346)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:157)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:166)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:222)
+	at jdk.proxy4/jdk.proxy4.$Proxy159.save(Unknown Source)
+	at com.example.springapp.service.FoodItemService.createFoodItem(FoodItemService.java:61)
+	at com.example.springapp.controller.FoodItemController.createFoodItem(FoodItemController.java:61)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158)
+	at org.springframework.security.authorization.method.AuthorizationManagerBeforeMethodInterceptor.proceed(AuthorizationManagerBeforeMethodInterceptor.java:271)
+	at org.springframework.security.authorization.method.AuthorizationManagerBeforeMethodInterceptor.attemptAuthorization(AuthorizationManagerBeforeMethodInterceptor.java:266)
+	at org.springframework.security.authorization.method.AuthorizationManagerBeforeMethodInterceptor.invoke(AuthorizationManagerBeforeMethodInterceptor.java:197)
+	at org.springframework.security.config.annotation.method.configuration.DeferringMethodInterceptor.invoke(DeferringMethodInterceptor.java:44)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:719)
+	at com.example.springapp.controller.FoodItemController$$SpringCGLIB$$0.createFoodItem(<generated>)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:653)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:723)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:371)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at com.example.springapp.config.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:61)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.hibernate.exception.DataException: could not execute statement [Value too long for column "IMAGE_URL CHARACTER VARYING(255)": "'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYP... (8279)"; SQL statement:
+insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default) [22001-240]] [insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default)]
+	at org.hibernate.exception.internal.SQLExceptionTypeDelegate.convert(SQLExceptionTypeDelegate.java:53)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:34)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:115)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:184)
+	at org.hibernate.id.insert.GetGeneratedKeysDelegate.performMutation(GetGeneratedKeysDelegate.java:103)
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorSingleNonBatched.performNonBatchedOperations(MutationExecutorSingleNonBatched.java:45)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:66)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:55)
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.doStaticInserts(InsertCoordinatorStandard.java:180)
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.coordinateInsert(InsertCoordinatorStandard.java:120)
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.insert(InsertCoordinatorStandard.java:84)
+	at org.hibernate.action.internal.EntityIdentityInsertAction.execute(EntityIdentityInsertAction.java:85)
+	at org.hibernate.engine.spi.ActionQueue.execute(ActionQueue.java:667)
+	at org.hibernate.engine.spi.ActionQueue.addResolvedEntityInsertAction(ActionQueue.java:291)
+	at org.hibernate.engine.spi.ActionQueue.addInsertAction(ActionQueue.java:270)
+	at org.hibernate.engine.spi.ActionQueue.addAction(ActionQueue.java:322)
+	at org.hibernate.event.internal.AbstractSaveEventListener.addInsertAction(AbstractSaveEventListener.java:371)
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSaveOrReplicate(AbstractSaveEventListener.java:285)
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSave(AbstractSaveEventListener.java:215)
+	at org.hibernate.event.internal.AbstractSaveEventListener.saveWithGeneratedId(AbstractSaveEventListener.java:133)
+	at org.hibernate.event.internal.DefaultPersistEventListener.entityIsTransient(DefaultPersistEventListener.java:145)
+	at org.hibernate.event.internal.DefaultPersistEventListener.persist(DefaultPersistEventListener.java:89)
+	at org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:73)
+	at org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:49)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:138)
+	at org.hibernate.internal.SessionImpl.firePersist(SessionImpl.java:689)
+	at org.hibernate.internal.SessionImpl.persist(SessionImpl.java:672)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.orm.jpa.ExtendedEntityManagerCreator$ExtendedEntityManagerInvocationHandler.invoke(ExtendedEntityManagerCreator.java:362)
+	at jdk.proxy4/jdk.proxy4.$Proxy144.persist(Unknown Source)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.orm.jpa.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler.invoke(SharedEntityManagerCreator.java:317)
+	at jdk.proxy4/jdk.proxy4.$Proxy144.persist(Unknown Source)
+	at org.springframework.data.jpa.repository.support.SimpleJpaRepository.save(SimpleJpaRepository.java:664)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker$RepositoryFragmentMethodInvoker.lambda$new$0(RepositoryMethodInvoker.java:278)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.doInvoke(RepositoryMethodInvoker.java:169)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.invoke(RepositoryMethodInvoker.java:158)
+	at org.springframework.data.repository.core.support.RepositoryComposition$RepositoryFragments.invoke(RepositoryComposition.java:545)
+	at org.springframework.data.repository.core.support.RepositoryComposition.invoke(RepositoryComposition.java:290)
+	at org.springframework.data.repository.core.support.RepositoryFactorySupport$ImplementationMethodExecutionInterceptor.invoke(RepositoryFactorySupport.java:690)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.doInvoke(QueryExecutorMethodInterceptor.java:171)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.invoke(QueryExecutorMethodInterceptor.java:146)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.data.projection.DefaultMethodInvokingMethodInterceptor.invoke(DefaultMethodInvokingMethodInterceptor.java:69)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:133)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:371)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:130)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:135)
+	... 117 common frames omitted
+Caused by: org.h2.jdbc.JdbcSQLDataException: Value too long for column "IMAGE_URL CHARACTER VARYING(255)": "'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYP... (8279)"; SQL statement:
+insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default) [22001-240]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:518)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at org.h2.message.DbException.get(DbException.java:223)
+	at org.h2.message.DbException.getValueTooLongException(DbException.java:334)
+	at org.h2.value.Value.getValueTooLongException(Value.java:2617)
+	at org.h2.value.Value.convertToVarchar(Value.java:1292)
+	at org.h2.value.Value.convertTo(Value.java:1148)
+	at org.h2.value.Value.convertForAssignTo(Value.java:1123)
+	at org.h2.table.Column.validateConvertUpdateSequence(Column.java:410)
+	at org.h2.table.Table.convertInsertRow(Table.java:948)
+	at org.h2.command.dml.Insert.insertRows(Insert.java:167)
+	at org.h2.command.dml.Insert.update(Insert.java:135)
+	at org.h2.command.CommandContainer.executeUpdateWithGeneratedKeys(CommandContainer.java:212)
+	at org.h2.command.CommandContainer.update(CommandContainer.java:133)
+	at org.h2.command.Command.executeUpdate(Command.java:306)
+	at org.h2.command.Command.executeUpdate(Command.java:250)
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdateInternal(JdbcPreparedStatement.java:213)
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdate(JdbcPreparedStatement.java:172)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:181)
+	... 175 common frames omitted
+2026-02-06 14:26:32.008 [http-nio-8080-exec-4] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.dao.DataIntegrityViolationException: could not execute statement [Value too long for column "IMAGE_URL CHARACTER VARYING(255)": "'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYP... (8279)"; SQL statement:<EOL>insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default) [22001-240]] [insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default)]; SQL [insert into food_items (available,category,description,image_url,name,price,id) values (?,?,?,?,?,?,default)]]
+2026-02-06 14:26:59.592 [http-nio-8080-exec-2] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems
+2026-02-06 14:26:59.598 [http-nio-8080-exec-2] INFO  c.example.springapp.controller.FoodItemController - Creating new food item: Biryani
+2026-02-06 14:26:59.598 [http-nio-8080-exec-2] INFO  com.example.springapp.service.FoodItemService - Creating food item: name=Biryani, price=250.0, category=Biryani
+2026-02-06 14:26:59.603 [http-nio-8080-exec-2] INFO  c.example.springapp.controller.FoodItemController - Food item created with id: 3
+2026-02-06 14:26:59.656 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:26:59.660 [http-nio-8080-exec-7] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:26:59.663 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:26:59.672 [http-nio-8080-exec-8] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:26:59.674 [http-nio-8080-exec-8] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:26:59.675 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.FoodItemService - Found 1 total food items
+2026-02-06 14:26:59.676 [http-nio-8080-exec-7] DEBUG c.example.springapp.controller.FoodItemController - Returned 1 total food items
+2026-02-06 14:26:59.677 [http-nio-8080-exec-8] DEBUG com.example.springapp.controller.OrderController - Returned 0 total orders
+2026-02-06 14:30:20.310 [http-nio-8080-exec-4] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems
+2026-02-06 14:30:20.318 [http-nio-8080-exec-4] INFO  c.example.springapp.controller.FoodItemController - Creating new food item: buffalo wings
+2026-02-06 14:30:20.318 [http-nio-8080-exec-4] INFO  com.example.springapp.service.FoodItemService - Creating food item: name=buffalo wings, price=159.0, category=Starters
+2026-02-06 14:30:20.322 [http-nio-8080-exec-4] INFO  c.example.springapp.controller.FoodItemController - Food item created with id: 4
+2026-02-06 14:30:20.368 [http-nio-8080-exec-2] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:30:20.375 [http-nio-8080-exec-2] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:30:20.376 [http-nio-8080-exec-2] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:30:20.386 [http-nio-8080-exec-2] DEBUG com.example.springapp.service.FoodItemService - Found 2 total food items
+2026-02-06 14:30:20.387 [http-nio-8080-exec-2] DEBUG c.example.springapp.controller.FoodItemController - Returned 2 total food items
+2026-02-06 14:30:20.387 [http-nio-8080-exec-6] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:30:20.392 [http-nio-8080-exec-6] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:30:20.397 [http-nio-8080-exec-6] DEBUG com.example.springapp.controller.OrderController - Returned 0 total orders
+2026-02-06 14:30:28.614 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/fooditems
+2026-02-06 14:30:28.616 [http-nio-8080-exec-7] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:30:28.617 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:30:28.625 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.FoodItemService - Found 2 available food items
+2026-02-06 14:30:28.626 [http-nio-8080-exec-7] DEBUG c.example.springapp.controller.FoodItemController - Returned 2 available food items
+2026-02-06 14:30:28.657 [http-nio-8080-exec-10] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:30:28.660 [http-nio-8080-exec-10] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:30:28.662 [http-nio-8080-exec-10] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:30:28.674 [http-nio-8080-exec-10] DEBUG com.example.springapp.controller.OrderController - Returned 0 orders for user: user1
+2026-02-06 14:32:18.146 [http-nio-8080-exec-3] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems
+2026-02-06 14:32:18.148 [http-nio-8080-exec-3] INFO  c.example.springapp.controller.FoodItemController - Creating new food item: Spring rolls
+2026-02-06 14:32:18.148 [http-nio-8080-exec-3] INFO  com.example.springapp.service.FoodItemService - Creating food item: name=Spring rolls, price=79.0, category=Snacks
+2026-02-06 14:32:18.148 [http-nio-8080-exec-3] INFO  c.example.springapp.controller.FoodItemController - Food item created with id: 5
+2026-02-06 14:32:18.202 [http-nio-8080-exec-9] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:32:18.203 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:32:18.204 [http-nio-8080-exec-9] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:32:18.205 [http-nio-8080-exec-7] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:32:18.205 [http-nio-8080-exec-9] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:32:18.208 [http-nio-8080-exec-7] DEBUG com.example.springapp.controller.OrderController - Returned 0 total orders
+2026-02-06 14:32:18.211 [http-nio-8080-exec-9] DEBUG com.example.springapp.service.FoodItemService - Found 3 total food items
+2026-02-06 14:32:18.211 [http-nio-8080-exec-9] DEBUG c.example.springapp.controller.FoodItemController - Returned 3 total food items
+2026-02-06 14:33:27.323 [http-nio-8080-exec-1] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems
+2026-02-06 14:33:27.326 [http-nio-8080-exec-1] INFO  c.example.springapp.controller.FoodItemController - Creating new food item: burger
+2026-02-06 14:33:27.328 [http-nio-8080-exec-1] INFO  com.example.springapp.service.FoodItemService - Creating food item: name=burger, price=169.0, category=Main Course
+2026-02-06 14:33:27.328 [http-nio-8080-exec-1] INFO  c.example.springapp.controller.FoodItemController - Food item created with id: 6
+2026-02-06 14:33:27.365 [http-nio-8080-exec-3] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:33:27.368 [http-nio-8080-exec-3] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:33:27.370 [http-nio-8080-exec-3] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:33:27.375 [http-nio-8080-exec-6] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:33:27.376 [http-nio-8080-exec-3] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:33:27.376 [http-nio-8080-exec-3] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:33:27.378 [http-nio-8080-exec-6] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:33:27.383 [http-nio-8080-exec-6] DEBUG com.example.springapp.controller.OrderController - Returned 0 total orders
+2026-02-06 14:33:59.798 [http-nio-8080-exec-8] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:33:59.798 [http-nio-8080-exec-10] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:33:59.801 [http-nio-8080-exec-8] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:33:59.801 [http-nio-8080-exec-10] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:33:59.801 [http-nio-8080-exec-8] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:33:59.803 [http-nio-8080-exec-10] DEBUG com.example.springapp.controller.OrderController - Returned 0 total orders
+2026-02-06 14:33:59.808 [http-nio-8080-exec-8] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:33:59.809 [http-nio-8080-exec-8] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:34:04.323 [http-nio-8080-exec-5] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:34:04.325 [http-nio-8080-exec-5] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:34:04.327 [http-nio-8080-exec-5] DEBUG com.example.springapp.controller.OrderController - Returned 0 total orders
+2026-02-06 14:34:07.433 [http-nio-8080-exec-4] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:34:07.436 [http-nio-8080-exec-4] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:34:07.437 [http-nio-8080-exec-3] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:34:07.440 [http-nio-8080-exec-4] DEBUG com.example.springapp.controller.OrderController - Returned 0 total orders
+2026-02-06 14:34:07.440 [http-nio-8080-exec-3] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:34:07.440 [http-nio-8080-exec-3] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:34:07.448 [http-nio-8080-exec-3] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:34:07.448 [http-nio-8080-exec-3] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:34:14.240 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/fooditems
+2026-02-06 14:34:14.240 [http-nio-8080-exec-7] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:34:14.243 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:34:14.249 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.FoodItemService - Found 4 available food items
+2026-02-06 14:34:14.250 [http-nio-8080-exec-7] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 available food items
+2026-02-06 14:34:14.286 [http-nio-8080-exec-10] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:34:14.288 [http-nio-8080-exec-10] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:34:14.289 [http-nio-8080-exec-10] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:34:14.297 [http-nio-8080-exec-10] DEBUG com.example.springapp.controller.OrderController - Returned 0 orders for user: user1
+2026-02-06 14:34:35.325 [http-nio-8080-exec-5] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders
+2026-02-06 14:34:35.398 [http-nio-8080-exec-5] INFO  com.example.springapp.controller.OrderController - Order placed by user: user1, items count: 1
+2026-02-06 14:34:35.399 [http-nio-8080-exec-5] INFO  com.example.springapp.service.OrderService - Placing order for user: user1, with 1 items
+2026-02-06 14:34:35.434 [http-nio-8080-exec-5] INFO  com.example.springapp.service.OrderService - Order placed successfully - id: 1, total: 500.0, user: user1
+2026-02-06 14:34:35.442 [http-nio-8080-exec-5] INFO  com.example.springapp.controller.OrderController - Order created with id: 1, total: 500.0
+2026-02-06 14:34:37.507 [http-nio-8080-exec-2] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:34:37.509 [http-nio-8080-exec-2] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:34:37.512 [http-nio-8080-exec-2] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:34:37.545 [http-nio-8080-exec-2] DEBUG com.example.springapp.controller.OrderController - Returned 1 orders for user: user1
+2026-02-06 14:34:46.728 [http-nio-8080-exec-3] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:34:46.729 [http-nio-8080-exec-3] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:34:46.736 [http-nio-8080-exec-3] DEBUG com.example.springapp.controller.OrderController - Returned 1 total orders
+2026-02-06 14:34:48.214 [http-nio-8080-exec-6] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:34:48.216 [http-nio-8080-exec-6] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:34:48.222 [http-nio-8080-exec-6] DEBUG com.example.springapp.controller.OrderController - Returned 1 total orders
+2026-02-06 14:34:51.212 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:34:51.214 [http-nio-8080-exec-7] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:34:51.223 [http-nio-8080-exec-7] DEBUG com.example.springapp.controller.OrderController - Returned 1 total orders
+2026-02-06 14:34:52.114 [http-nio-8080-exec-10] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:34:52.117 [http-nio-8080-exec-10] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:34:52.120 [http-nio-8080-exec-5] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:34:52.120 [http-nio-8080-exec-5] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:34:52.120 [http-nio-8080-exec-5] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:34:52.120 [http-nio-8080-exec-10] DEBUG com.example.springapp.controller.OrderController - Returned 1 total orders
+2026-02-06 14:34:52.136 [http-nio-8080-exec-5] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:34:52.136 [http-nio-8080-exec-5] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:34:59.654 [http-nio-8080-exec-2] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:34:59.660 [http-nio-8080-exec-2] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:34:59.661 [http-nio-8080-exec-2] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:34:59.663 [http-nio-8080-exec-3] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:34:59.665 [http-nio-8080-exec-3] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:34:59.674 [http-nio-8080-exec-2] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:34:59.674 [http-nio-8080-exec-2] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:34:59.679 [http-nio-8080-exec-3] DEBUG com.example.springapp.controller.OrderController - Returned 1 total orders
+2026-02-06 14:35:02.696 [http-nio-8080-exec-6] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:35:02.697 [http-nio-8080-exec-6] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:35:02.704 [http-nio-8080-exec-6] DEBUG com.example.springapp.controller.OrderController - Returned 1 total orders
+2026-02-06 14:35:04.230 [http-nio-8080-exec-9] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:35:04.230 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:35:04.231 [http-nio-8080-exec-7] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:35:04.232 [http-nio-8080-exec-9] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:35:04.232 [http-nio-8080-exec-9] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:35:04.239 [http-nio-8080-exec-9] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:35:04.240 [http-nio-8080-exec-7] DEBUG com.example.springapp.controller.OrderController - Returned 1 total orders
+2026-02-06 14:35:04.240 [http-nio-8080-exec-9] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:35:50.452 [http-nio-8080-exec-10] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/fooditems
+2026-02-06 14:35:50.456 [http-nio-8080-exec-10] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:35:50.456 [http-nio-8080-exec-10] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:35:50.459 [http-nio-8080-exec-10] DEBUG com.example.springapp.service.FoodItemService - Found 4 available food items
+2026-02-06 14:35:50.460 [http-nio-8080-exec-10] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 available food items
+2026-02-06 14:35:50.481 [http-nio-8080-exec-1] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:35:50.483 [http-nio-8080-exec-1] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:35:50.484 [http-nio-8080-exec-1] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:35:50.497 [http-nio-8080-exec-1] DEBUG com.example.springapp.controller.OrderController - Returned 1 orders for user: user1
+2026-02-06 14:36:22.779 [http-nio-8080-exec-3] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders
+2026-02-06 14:36:22.781 [http-nio-8080-exec-3] INFO  com.example.springapp.controller.OrderController - Order placed by user: user1, items count: 2
+2026-02-06 14:36:22.781 [http-nio-8080-exec-3] INFO  com.example.springapp.service.OrderService - Placing order for user: user1, with 2 items
+2026-02-06 14:36:22.801 [http-nio-8080-exec-3] INFO  com.example.springapp.service.OrderService - Order placed successfully - id: 2, total: 838.0, user: user1
+2026-02-06 14:36:22.803 [http-nio-8080-exec-3] INFO  com.example.springapp.controller.OrderController - Order created with id: 2, total: 838.0
+2026-02-06 14:36:24.391 [http-nio-8080-exec-9] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:36:24.394 [http-nio-8080-exec-9] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:36:24.394 [http-nio-8080-exec-9] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:36:24.410 [http-nio-8080-exec-9] DEBUG com.example.springapp.controller.OrderController - Returned 2 orders for user: user1
+2026-02-06 14:36:29.703 [http-nio-8080-exec-10] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:36:29.705 [http-nio-8080-exec-10] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:36:29.706 [http-nio-8080-exec-5] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:36:29.707 [http-nio-8080-exec-5] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:36:29.707 [http-nio-8080-exec-5] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:36:29.711 [http-nio-8080-exec-5] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:36:29.711 [http-nio-8080-exec-5] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:36:29.725 [http-nio-8080-exec-10] DEBUG com.example.springapp.controller.OrderController - Returned 2 total orders
+2026-02-06 14:36:32.622 [http-nio-8080-exec-1] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:36:32.622 [http-nio-8080-exec-1] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:36:32.637 [http-nio-8080-exec-1] DEBUG com.example.springapp.controller.OrderController - Returned 2 total orders
+2026-02-06 14:36:47.086 [http-nio-8080-exec-2] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/2/status
+2026-02-06 14:36:47.097 [http-nio-8080-exec-2] INFO  com.example.springapp.controller.OrderController - Admin updating order id: 2 to status: PREPARING
+2026-02-06 14:36:47.099 [http-nio-8080-exec-2] INFO  com.example.springapp.service.OrderService - Updating order 2 status to PREPARING
+2026-02-06 14:36:47.103 [http-nio-8080-exec-2] INFO  com.example.springapp.service.OrderService - Order 2 status changed: PENDING -> PREPARING
+2026-02-06 14:36:47.152 [http-nio-8080-exec-6] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:36:47.154 [http-nio-8080-exec-6] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:36:47.163 [http-nio-8080-exec-6] DEBUG com.example.springapp.controller.OrderController - Returned 2 total orders
+2026-02-06 14:36:50.624 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:36:50.624 [http-nio-8080-exec-7] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:36:50.624 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:36:50.631 [http-nio-8080-exec-7] DEBUG com.example.springapp.controller.OrderController - Returned 2 orders for user: user1
+2026-02-06 14:37:03.810 [http-nio-8080-exec-1] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/2/status
+2026-02-06 14:37:03.810 [http-nio-8080-exec-1] INFO  com.example.springapp.controller.OrderController - Admin updating order id: 2 to status: DELIVERED
+2026-02-06 14:37:03.810 [http-nio-8080-exec-1] INFO  com.example.springapp.service.OrderService - Updating order 2 status to DELIVERED
+2026-02-06 14:37:03.810 [http-nio-8080-exec-1] INFO  com.example.springapp.service.OrderService - Order 2 status changed: PREPARING -> DELIVERED
+2026-02-06 14:37:03.839 [http-nio-8080-exec-2] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:37:03.842 [http-nio-8080-exec-2] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:37:03.842 [http-nio-8080-exec-2] DEBUG com.example.springapp.controller.OrderController - Returned 2 total orders
+2026-02-06 14:37:07.003 [http-nio-8080-exec-6] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:37:07.003 [http-nio-8080-exec-6] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:37:07.004 [http-nio-8080-exec-6] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:37:07.017 [http-nio-8080-exec-6] DEBUG com.example.springapp.controller.OrderController - Returned 2 orders for user: user1
+2026-02-06 14:37:18.598 [http-nio-8080-exec-5] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:37:18.598 [http-nio-8080-exec-8] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:37:18.598 [http-nio-8080-exec-5] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:37:18.602 [http-nio-8080-exec-8] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:37:18.603 [http-nio-8080-exec-8] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:37:18.606 [http-nio-8080-exec-8] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:37:18.607 [http-nio-8080-exec-8] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:37:18.609 [http-nio-8080-exec-5] DEBUG com.example.springapp.controller.OrderController - Returned 2 total orders
+2026-02-06 14:37:19.791 [http-nio-8080-exec-10] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:37:19.793 [http-nio-8080-exec-1] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:37:19.795 [http-nio-8080-exec-10] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:37:19.795 [http-nio-8080-exec-1] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:37:19.795 [http-nio-8080-exec-1] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:37:19.800 [http-nio-8080-exec-1] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:37:19.800 [http-nio-8080-exec-1] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:37:19.807 [http-nio-8080-exec-10] DEBUG com.example.springapp.controller.OrderController - Returned 2 total orders
+2026-02-06 14:37:32.917 [http-nio-8080-exec-2] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:37:32.918 [http-nio-8080-exec-2] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:37:32.932 [http-nio-8080-exec-2] DEBUG com.example.springapp.controller.OrderController - Returned 2 total orders
+2026-02-06 14:37:40.675 [http-nio-8080-exec-6] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:37:40.676 [http-nio-8080-exec-6] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:37:40.677 [http-nio-8080-exec-6] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:37:40.681 [http-nio-8080-exec-6] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:37:40.682 [http-nio-8080-exec-6] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:37:40.686 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:37:40.688 [http-nio-8080-exec-7] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:37:40.699 [http-nio-8080-exec-7] DEBUG com.example.springapp.controller.OrderController - Returned 2 total orders
+2026-02-06 14:37:45.854 [http-nio-8080-exec-5] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/3
+2026-02-06 14:37:45.858 [http-nio-8080-exec-5] INFO  c.example.springapp.controller.FoodItemController - Updating food item id: 3, name: Biryani
+2026-02-06 14:37:45.859 [http-nio-8080-exec-5] INFO  com.example.springapp.service.FoodItemService - Updating food item id: 3, new name: Biryani
+2026-02-06 14:37:45.886 [http-nio-8080-exec-10] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:37:45.887 [http-nio-8080-exec-10] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:37:45.888 [http-nio-8080-exec-10] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:37:45.891 [http-nio-8080-exec-10] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:37:45.892 [http-nio-8080-exec-10] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:37:52.243 [http-nio-8080-exec-2] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/3
+2026-02-06 14:37:52.243 [http-nio-8080-exec-2] INFO  c.example.springapp.controller.FoodItemController - Fetching food item with id: 3
+2026-02-06 14:37:52.243 [http-nio-8080-exec-2] DEBUG com.example.springapp.service.FoodItemService - Looking up food item with id: 3
+2026-02-06 14:38:00.046 [http-nio-8080-exec-9] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/3
+2026-02-06 14:38:00.048 [http-nio-8080-exec-9] INFO  c.example.springapp.controller.FoodItemController - Updating food item id: 3, name: Biryani
+2026-02-06 14:38:00.048 [http-nio-8080-exec-9] INFO  com.example.springapp.service.FoodItemService - Updating food item id: 3, new name: Biryani
+2026-02-06 14:38:00.089 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:38:00.092 [http-nio-8080-exec-7] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:38:00.092 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:38:00.092 [http-nio-8080-exec-5] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:38:00.097 [http-nio-8080-exec-5] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:38:00.101 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:38:00.103 [http-nio-8080-exec-7] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:38:00.110 [http-nio-8080-exec-5] DEBUG com.example.springapp.controller.OrderController - Returned 2 total orders
+2026-02-06 14:38:31.416 [http-nio-8080-exec-4] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:38:31.416 [http-nio-8080-exec-2] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:38:31.418 [http-nio-8080-exec-4] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:38:31.418 [http-nio-8080-exec-2] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:38:31.418 [http-nio-8080-exec-2] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:38:31.424 [http-nio-8080-exec-2] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:38:31.425 [http-nio-8080-exec-2] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:38:31.435 [http-nio-8080-exec-4] DEBUG com.example.springapp.controller.OrderController - Returned 2 total orders
+2026-02-06 14:38:35.179 [http-nio-8080-exec-9] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:38:35.179 [http-nio-8080-exec-9] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:38:35.182 [http-nio-8080-exec-9] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:38:35.192 [http-nio-8080-exec-9] DEBUG com.example.springapp.controller.OrderController - Returned 2 orders for user: user1
+2026-02-06 14:38:49.096 [http-nio-8080-exec-8] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:38:49.099 [http-nio-8080-exec-8] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:38:49.100 [http-nio-8080-exec-8] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:38:49.115 [http-nio-8080-exec-8] DEBUG com.example.springapp.controller.OrderController - Returned 2 orders for user: user1
+2026-02-06 14:38:56.749 [http-nio-8080-exec-1] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:38:56.750 [http-nio-8080-exec-10] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:38:56.751 [http-nio-8080-exec-1] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:38:56.751 [http-nio-8080-exec-10] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:38:56.752 [http-nio-8080-exec-10] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:38:56.758 [http-nio-8080-exec-10] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:38:56.758 [http-nio-8080-exec-10] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:38:56.762 [http-nio-8080-exec-1] DEBUG com.example.springapp.controller.OrderController - Returned 2 total orders
+2026-02-06 14:39:21.900 [http-nio-8080-exec-3] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:39:21.900 [http-nio-8080-exec-9] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:39:21.903 [http-nio-8080-exec-9] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:39:21.903 [http-nio-8080-exec-3] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:39:21.903 [http-nio-8080-exec-9] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:39:21.910 [http-nio-8080-exec-9] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:39:21.910 [http-nio-8080-exec-9] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:39:21.917 [http-nio-8080-exec-3] DEBUG com.example.springapp.controller.OrderController - Returned 2 total orders
+2026-02-06 14:39:39.108 [http-nio-8080-exec-8] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:39:39.112 [http-nio-8080-exec-8] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:39:39.112 [http-nio-8080-exec-8] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:39:39.120 [http-nio-8080-exec-8] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:39:39.120 [http-nio-8080-exec-5] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:39:39.121 [http-nio-8080-exec-8] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:39:39.123 [http-nio-8080-exec-5] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:39:39.145 [http-nio-8080-exec-5] DEBUG com.example.springapp.controller.OrderController - Returned 2 total orders
+2026-02-06 14:39:50.628 [http-nio-8080-exec-2] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:39:50.628 [http-nio-8080-exec-4] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:39:50.631 [http-nio-8080-exec-4] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:39:50.631 [http-nio-8080-exec-2] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:39:50.631 [http-nio-8080-exec-4] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:39:50.641 [http-nio-8080-exec-4] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:39:50.642 [http-nio-8080-exec-4] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:39:50.648 [http-nio-8080-exec-2] DEBUG com.example.springapp.controller.OrderController - Returned 2 total orders
+2026-02-06 14:39:51.378 [http-nio-8080-exec-9] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:39:51.380 [http-nio-8080-exec-9] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:39:51.389 [http-nio-8080-exec-9] DEBUG com.example.springapp.controller.OrderController - Returned 2 total orders
+2026-02-06 14:41:51.039 [http-nio-8080-exec-5] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:41:51.039 [http-nio-8080-exec-10] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:41:51.041 [http-nio-8080-exec-5] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:41:51.041 [http-nio-8080-exec-10] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:41:51.041 [http-nio-8080-exec-5] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:41:51.050 [http-nio-8080-exec-5] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:41:51.050 [http-nio-8080-exec-5] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:41:51.057 [http-nio-8080-exec-10] DEBUG com.example.springapp.controller.OrderController - Returned 2 total orders
+2026-02-06 14:43:07.649 [http-nio-8080-exec-9] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:43:07.655 [http-nio-8080-exec-9] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:43:07.662 [http-nio-8080-exec-9] DEBUG com.example.springapp.controller.OrderController - Returned 2 total orders
+2026-02-06 14:43:08.383 [http-nio-8080-exec-6] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:43:08.384 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:43:08.386 [http-nio-8080-exec-6] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:43:08.388 [http-nio-8080-exec-7] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:43:08.389 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:43:08.397 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:43:08.398 [http-nio-8080-exec-7] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:43:08.402 [http-nio-8080-exec-6] DEBUG com.example.springapp.controller.OrderController - Returned 2 total orders
+2026-02-06 14:43:09.879 [http-nio-8080-exec-5] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:43:09.879 [http-nio-8080-exec-8] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:43:09.882 [http-nio-8080-exec-5] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:43:09.882 [http-nio-8080-exec-8] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:43:09.882 [http-nio-8080-exec-8] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:43:09.885 [http-nio-8080-exec-8] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:43:09.889 [http-nio-8080-exec-8] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:43:09.897 [http-nio-8080-exec-5] DEBUG com.example.springapp.controller.OrderController - Returned 2 total orders
+2026-02-06 14:43:34.048 [http-nio-8080-exec-4] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/fooditems
+2026-02-06 14:43:34.050 [http-nio-8080-exec-4] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:43:34.050 [http-nio-8080-exec-4] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:43:34.051 [http-nio-8080-exec-4] DEBUG com.example.springapp.service.FoodItemService - Found 3 available food items
+2026-02-06 14:43:34.051 [http-nio-8080-exec-4] DEBUG c.example.springapp.controller.FoodItemController - Returned 3 available food items
+2026-02-06 14:43:34.063 [http-nio-8080-exec-2] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:43:34.063 [http-nio-8080-exec-2] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:43:34.064 [http-nio-8080-exec-2] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:43:34.072 [http-nio-8080-exec-2] DEBUG com.example.springapp.controller.OrderController - Returned 2 orders for user: user1
+2026-02-06 14:43:59.661 [http-nio-8080-exec-3] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders
+2026-02-06 14:43:59.661 [http-nio-8080-exec-3] INFO  com.example.springapp.controller.OrderController - Order placed by user: user1, items count: 1
+2026-02-06 14:43:59.661 [http-nio-8080-exec-3] INFO  com.example.springapp.service.OrderService - Placing order for user: user1, with 1 items
+2026-02-06 14:43:59.679 [http-nio-8080-exec-3] INFO  com.example.springapp.service.OrderService - Order placed successfully - id: 3, total: 79.0, user: user1
+2026-02-06 14:43:59.682 [http-nio-8080-exec-3] INFO  com.example.springapp.controller.OrderController - Order created with id: 3, total: 79.0
+2026-02-06 14:44:01.744 [http-nio-8080-exec-6] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:44:01.745 [http-nio-8080-exec-6] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:44:01.746 [http-nio-8080-exec-6] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:44:01.757 [http-nio-8080-exec-6] DEBUG com.example.springapp.controller.OrderController - Returned 3 orders for user: user1
+2026-02-06 14:44:03.728 [http-nio-8080-exec-5] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/fooditems
+2026-02-06 14:44:03.730 [http-nio-8080-exec-5] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:44:03.730 [http-nio-8080-exec-5] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:44:03.732 [http-nio-8080-exec-5] DEBUG com.example.springapp.service.FoodItemService - Found 3 available food items
+2026-02-06 14:44:03.732 [http-nio-8080-exec-5] DEBUG c.example.springapp.controller.FoodItemController - Returned 3 available food items
+2026-02-06 14:44:03.741 [http-nio-8080-exec-10] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:44:03.741 [http-nio-8080-exec-10] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:44:03.741 [http-nio-8080-exec-10] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:44:03.748 [http-nio-8080-exec-10] DEBUG com.example.springapp.controller.OrderController - Returned 3 orders for user: user1
+2026-02-06 14:44:13.025 [http-nio-8080-exec-2] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:44:13.027 [http-nio-8080-exec-2] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:44:13.045 [http-nio-8080-exec-2] DEBUG com.example.springapp.controller.OrderController - Returned 3 total orders
+2026-02-06 14:44:15.809 [http-nio-8080-exec-3] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/3/status
+2026-02-06 14:44:15.809 [http-nio-8080-exec-3] INFO  com.example.springapp.controller.OrderController - Admin updating order id: 3 to status: DELIVERED
+2026-02-06 14:44:15.809 [http-nio-8080-exec-3] INFO  com.example.springapp.service.OrderService - Updating order 3 status to DELIVERED
+2026-02-06 14:44:15.819 [http-nio-8080-exec-3] INFO  com.example.springapp.service.OrderService - Order 3 status changed: PENDING -> DELIVERED
+2026-02-06 14:44:15.832 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:44:15.832 [http-nio-8080-exec-7] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:44:15.845 [http-nio-8080-exec-7] DEBUG com.example.springapp.controller.OrderController - Returned 3 total orders
+2026-02-06 14:46:46.372 [http-nio-8080-exec-5] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/fooditems
+2026-02-06 14:46:46.373 [http-nio-8080-exec-5] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:46:46.373 [http-nio-8080-exec-5] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:46:46.377 [http-nio-8080-exec-5] DEBUG com.example.springapp.service.FoodItemService - Found 3 available food items
+2026-02-06 14:46:46.377 [http-nio-8080-exec-5] DEBUG c.example.springapp.controller.FoodItemController - Returned 3 available food items
+2026-02-06 14:46:46.413 [http-nio-8080-exec-4] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:46:46.415 [http-nio-8080-exec-4] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:46:46.415 [http-nio-8080-exec-4] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:46:46.429 [http-nio-8080-exec-4] DEBUG com.example.springapp.controller.OrderController - Returned 3 orders for user: user1
+2026-02-06 14:46:46.472 [http-nio-8080-exec-2] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:46:46.475 [http-nio-8080-exec-2] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:46:46.489 [http-nio-8080-exec-2] DEBUG com.example.springapp.controller.OrderController - Returned 3 total orders
+2026-02-06 14:48:13.837 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/fooditems
+2026-02-06 14:48:13.839 [http-nio-8080-exec-7] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:48:13.844 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:48:13.848 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.FoodItemService - Found 3 available food items
+2026-02-06 14:48:13.849 [http-nio-8080-exec-7] DEBUG c.example.springapp.controller.FoodItemController - Returned 3 available food items
+2026-02-06 14:48:13.928 [http-nio-8080-exec-8] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:48:13.929 [http-nio-8080-exec-8] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:48:13.930 [http-nio-8080-exec-8] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:48:13.943 [http-nio-8080-exec-10] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:48:13.947 [http-nio-8080-exec-10] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:48:13.952 [http-nio-8080-exec-8] DEBUG com.example.springapp.controller.OrderController - Returned 3 orders for user: user1
+2026-02-06 14:48:13.969 [http-nio-8080-exec-10] DEBUG com.example.springapp.controller.OrderController - Returned 3 total orders
+2026-02-06 14:48:55.390 [http-nio-8080-exec-1] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:48:55.391 [http-nio-8080-exec-1] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:48:55.405 [http-nio-8080-exec-1] DEBUG com.example.springapp.controller.OrderController - Returned 3 total orders
+2026-02-06 14:48:55.421 [http-nio-8080-exec-9] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/fooditems
+2026-02-06 14:48:55.423 [http-nio-8080-exec-9] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:48:55.423 [http-nio-8080-exec-9] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:48:55.427 [http-nio-8080-exec-9] DEBUG com.example.springapp.service.FoodItemService - Found 3 available food items
+2026-02-06 14:48:55.427 [http-nio-8080-exec-9] DEBUG c.example.springapp.controller.FoodItemController - Returned 3 available food items
+2026-02-06 14:48:55.446 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:48:55.447 [http-nio-8080-exec-7] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:48:55.448 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:48:55.468 [http-nio-8080-exec-7] DEBUG com.example.springapp.controller.OrderController - Returned 3 orders for user: user1
+2026-02-06 14:49:27.903 [http-nio-8080-exec-8] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:49:27.905 [http-nio-8080-exec-8] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:49:27.955 [http-nio-8080-exec-8] DEBUG com.example.springapp.controller.OrderController - Returned 3 total orders
+2026-02-06 14:49:27.990 [http-nio-8080-exec-4] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/fooditems
+2026-02-06 14:49:27.994 [http-nio-8080-exec-4] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:49:27.999 [http-nio-8080-exec-4] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:49:28.001 [http-nio-8080-exec-4] DEBUG com.example.springapp.service.FoodItemService - Found 3 available food items
+2026-02-06 14:49:28.001 [http-nio-8080-exec-4] DEBUG c.example.springapp.controller.FoodItemController - Returned 3 available food items
+2026-02-06 14:49:28.037 [http-nio-8080-exec-2] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:49:28.038 [http-nio-8080-exec-2] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:49:28.038 [http-nio-8080-exec-2] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:49:28.057 [http-nio-8080-exec-2] DEBUG com.example.springapp.controller.OrderController - Returned 3 orders for user: user1
+2026-02-06 14:49:43.342 [http-nio-8080-exec-3] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/fooditems
+2026-02-06 14:49:43.345 [http-nio-8080-exec-3] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:49:43.345 [http-nio-8080-exec-3] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:49:43.348 [http-nio-8080-exec-3] DEBUG com.example.springapp.service.FoodItemService - Found 3 available food items
+2026-02-06 14:49:43.348 [http-nio-8080-exec-3] DEBUG c.example.springapp.controller.FoodItemController - Returned 3 available food items
+2026-02-06 14:49:43.352 [http-nio-8080-exec-6] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:49:43.357 [http-nio-8080-exec-6] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:49:43.377 [http-nio-8080-exec-6] DEBUG com.example.springapp.controller.OrderController - Returned 3 total orders
+2026-02-06 14:49:43.394 [http-nio-8080-exec-8] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:49:43.397 [http-nio-8080-exec-8] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:49:43.397 [http-nio-8080-exec-8] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:49:43.415 [http-nio-8080-exec-8] DEBUG com.example.springapp.controller.OrderController - Returned 3 orders for user: user1
+2026-02-06 14:51:31.156 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/fooditems
+2026-02-06 14:51:31.156 [http-nio-8080-exec-9] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:51:31.157 [http-nio-8080-exec-7] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:51:31.157 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:51:31.158 [http-nio-8080-exec-9] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:51:31.161 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.FoodItemService - Found 3 available food items
+2026-02-06 14:51:31.166 [http-nio-8080-exec-7] DEBUG c.example.springapp.controller.FoodItemController - Returned 3 available food items
+2026-02-06 14:51:31.186 [http-nio-8080-exec-9] DEBUG com.example.springapp.controller.OrderController - Returned 3 total orders
+2026-02-06 14:51:31.211 [http-nio-8080-exec-6] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:51:31.213 [http-nio-8080-exec-6] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:51:31.216 [http-nio-8080-exec-6] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:51:31.241 [http-nio-8080-exec-6] DEBUG com.example.springapp.controller.OrderController - Returned 3 orders for user: user1
+2026-02-06 14:53:55.799 [http-nio-8080-exec-1] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/fooditems
+2026-02-06 14:53:55.801 [http-nio-8080-exec-1] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:53:55.801 [http-nio-8080-exec-1] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:53:55.804 [http-nio-8080-exec-2] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:53:55.805 [http-nio-8080-exec-1] DEBUG com.example.springapp.service.FoodItemService - Found 3 available food items
+2026-02-06 14:53:55.810 [http-nio-8080-exec-1] DEBUG c.example.springapp.controller.FoodItemController - Returned 3 available food items
+2026-02-06 14:53:55.810 [http-nio-8080-exec-2] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:53:55.833 [http-nio-8080-exec-2] DEBUG com.example.springapp.controller.OrderController - Returned 3 total orders
+2026-02-06 14:53:55.865 [http-nio-8080-exec-9] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:53:55.866 [http-nio-8080-exec-9] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:53:55.867 [http-nio-8080-exec-9] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:53:55.892 [http-nio-8080-exec-9] DEBUG com.example.springapp.controller.OrderController - Returned 3 orders for user: user1
+2026-02-06 14:54:15.204 [http-nio-8080-exec-6] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:54:15.206 [http-nio-8080-exec-6] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:54:15.207 [http-nio-8080-exec-8] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/fooditems
+2026-02-06 14:54:15.207 [http-nio-8080-exec-8] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:54:15.209 [http-nio-8080-exec-8] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:54:15.211 [http-nio-8080-exec-8] DEBUG com.example.springapp.service.FoodItemService - Found 3 available food items
+2026-02-06 14:54:15.213 [http-nio-8080-exec-8] DEBUG c.example.springapp.controller.FoodItemController - Returned 3 available food items
+2026-02-06 14:54:15.220 [http-nio-8080-exec-6] DEBUG com.example.springapp.controller.OrderController - Returned 3 total orders
+2026-02-06 14:54:15.234 [http-nio-8080-exec-4] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:54:15.236 [http-nio-8080-exec-4] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:54:15.236 [http-nio-8080-exec-4] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:54:15.247 [http-nio-8080-exec-4] DEBUG com.example.springapp.controller.OrderController - Returned 3 orders for user: user1
+2026-02-06 14:55:04.744 [http-nio-8080-exec-2] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:55:04.744 [http-nio-8080-exec-2] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:55:04.756 [http-nio-8080-exec-2] DEBUG com.example.springapp.controller.OrderController - Returned 3 total orders
+2026-02-06 14:55:05.636 [http-nio-8080-exec-9] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:55:05.638 [http-nio-8080-exec-9] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:55:05.638 [http-nio-8080-exec-9] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:55:05.640 [http-nio-8080-exec-3] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:55:05.641 [http-nio-8080-exec-9] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:55:05.642 [http-nio-8080-exec-3] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:55:05.642 [http-nio-8080-exec-9] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:55:05.653 [http-nio-8080-exec-3] DEBUG com.example.springapp.controller.OrderController - Returned 3 total orders
+2026-02-06 14:55:09.546 [http-nio-8080-exec-8] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/5
+2026-02-06 14:55:09.548 [http-nio-8080-exec-8] INFO  c.example.springapp.controller.FoodItemController - Fetching food item with id: 5
+2026-02-06 14:55:09.549 [http-nio-8080-exec-8] DEBUG com.example.springapp.service.FoodItemService - Looking up food item with id: 5
+2026-02-06 14:55:38.851 [http-nio-8080-exec-10] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/5
+2026-02-06 14:55:38.855 [http-nio-8080-exec-10] INFO  c.example.springapp.controller.FoodItemController - Updating food item id: 5, name: Spring rolls
+2026-02-06 14:55:38.855 [http-nio-8080-exec-10] INFO  com.example.springapp.service.FoodItemService - Updating food item id: 5, new name: Spring rolls
+2026-02-06 14:55:38.884 [http-nio-8080-exec-1] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:55:38.890 [http-nio-8080-exec-1] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:55:38.891 [http-nio-8080-exec-1] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:55:38.903 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:55:38.906 [http-nio-8080-exec-1] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:55:38.906 [http-nio-8080-exec-1] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 14:55:38.908 [http-nio-8080-exec-7] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:55:38.916 [http-nio-8080-exec-7] DEBUG com.example.springapp.controller.OrderController - Returned 3 total orders
+2026-02-06 14:55:41.371 [http-nio-8080-exec-3] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/fooditems
+2026-02-06 14:55:41.373 [http-nio-8080-exec-3] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:55:41.373 [http-nio-8080-exec-3] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:55:41.374 [http-nio-8080-exec-3] DEBUG com.example.springapp.service.FoodItemService - Found 3 available food items
+2026-02-06 14:55:41.375 [http-nio-8080-exec-3] DEBUG c.example.springapp.controller.FoodItemController - Returned 3 available food items
+2026-02-06 14:55:41.399 [http-nio-8080-exec-8] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:55:41.401 [http-nio-8080-exec-8] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:55:41.405 [http-nio-8080-exec-8] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:55:41.430 [http-nio-8080-exec-8] DEBUG com.example.springapp.controller.OrderController - Returned 3 orders for user: user1
+2026-02-06 14:56:32.023 [http-nio-8080-exec-10] INFO  com.example.springapp.controller.AuthController - Registration request received for username: user3
+2026-02-06 14:56:32.023 [http-nio-8080-exec-10] INFO  com.example.springapp.service.UserService - Registering new user: user3, email: user3@gmail.com
+2026-02-06 14:56:32.143 [http-nio-8080-exec-10] INFO  com.example.springapp.service.UserService - User registered successfully: user3, role: USER
+2026-02-06 14:56:32.143 [http-nio-8080-exec-10] INFO  com.example.springapp.controller.AuthController - Registration successful for username: user3, role: USER
+2026-02-06 14:56:32.289 [http-nio-8080-exec-2] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user3, role: USER, URI: /api/fooditems
+2026-02-06 14:56:32.291 [http-nio-8080-exec-2] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:56:32.291 [http-nio-8080-exec-2] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:56:32.293 [http-nio-8080-exec-2] DEBUG com.example.springapp.service.FoodItemService - Found 3 available food items
+2026-02-06 14:56:32.293 [http-nio-8080-exec-2] DEBUG c.example.springapp.controller.FoodItemController - Returned 3 available food items
+2026-02-06 14:56:32.318 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user3, role: USER, URI: /api/orders/my
+2026-02-06 14:56:32.322 [http-nio-8080-exec-7] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user3
+2026-02-06 14:56:32.322 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user3
+2026-02-06 14:56:32.335 [http-nio-8080-exec-7] DEBUG com.example.springapp.controller.OrderController - Returned 0 orders for user: user3
+2026-02-06 14:57:12.579 [http-nio-8080-exec-5] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user3, role: USER, URI: /api/orders
+2026-02-06 14:57:12.605 [http-nio-8080-exec-5] INFO  com.example.springapp.controller.OrderController - Order placed by user: user3, items count: 3
+2026-02-06 14:57:12.606 [http-nio-8080-exec-5] INFO  com.example.springapp.service.OrderService - Placing order for user: user3, with 3 items
+2026-02-06 14:57:12.613 [http-nio-8080-exec-5] INFO  com.example.springapp.service.OrderService - Order placed successfully - id: 4, total: 566.0, user: user3
+2026-02-06 14:57:12.615 [http-nio-8080-exec-5] INFO  com.example.springapp.controller.OrderController - Order created with id: 4, total: 566.0
+2026-02-06 14:57:14.667 [http-nio-8080-exec-6] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user3, role: USER, URI: /api/orders/my
+2026-02-06 14:57:14.668 [http-nio-8080-exec-6] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user3
+2026-02-06 14:57:14.668 [http-nio-8080-exec-6] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user3
+2026-02-06 14:57:14.674 [http-nio-8080-exec-6] DEBUG com.example.springapp.controller.OrderController - Returned 1 orders for user: user3
+2026-02-06 14:57:33.649 [http-nio-8080-exec-4] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:57:33.651 [http-nio-8080-exec-4] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:57:33.655 [http-nio-8080-exec-4] DEBUG com.example.springapp.controller.OrderController - Returned 4 total orders
+2026-02-06 14:58:04.522 [http-nio-8080-exec-1] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/4/status
+2026-02-06 14:58:04.522 [http-nio-8080-exec-1] INFO  com.example.springapp.controller.OrderController - Admin updating order id: 4 to status: PREPARING
+2026-02-06 14:58:04.522 [http-nio-8080-exec-1] INFO  com.example.springapp.service.OrderService - Updating order 4 status to PREPARING
+2026-02-06 14:58:04.522 [http-nio-8080-exec-1] INFO  com.example.springapp.service.OrderService - Order 4 status changed: PENDING -> PREPARING
+2026-02-06 14:58:04.543 [http-nio-8080-exec-9] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:58:04.543 [http-nio-8080-exec-9] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:58:04.553 [http-nio-8080-exec-9] DEBUG com.example.springapp.controller.OrderController - Returned 4 total orders
+2026-02-06 14:58:07.450 [http-nio-8080-exec-5] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user3, role: USER, URI: /api/orders/my
+2026-02-06 14:58:07.450 [http-nio-8080-exec-5] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user3
+2026-02-06 14:58:07.451 [http-nio-8080-exec-5] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user3
+2026-02-06 14:58:07.454 [http-nio-8080-exec-5] DEBUG com.example.springapp.controller.OrderController - Returned 1 orders for user: user3
+2026-02-06 14:58:22.217 [http-nio-8080-exec-6] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/4/status
+2026-02-06 14:58:22.217 [http-nio-8080-exec-6] INFO  com.example.springapp.controller.OrderController - Admin updating order id: 4 to status: DELIVERED
+2026-02-06 14:58:22.217 [http-nio-8080-exec-6] INFO  com.example.springapp.service.OrderService - Updating order 4 status to DELIVERED
+2026-02-06 14:58:22.217 [http-nio-8080-exec-6] INFO  com.example.springapp.service.OrderService - Order 4 status changed: PREPARING -> DELIVERED
+2026-02-06 14:58:22.233 [http-nio-8080-exec-4] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:58:22.234 [http-nio-8080-exec-4] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:58:22.234 [http-nio-8080-exec-4] DEBUG com.example.springapp.controller.OrderController - Returned 4 total orders
+2026-02-06 14:58:28.266 [http-nio-8080-exec-1] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user1, role: USER, URI: /api/orders/my
+2026-02-06 14:58:28.267 [http-nio-8080-exec-1] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user1
+2026-02-06 14:58:28.267 [http-nio-8080-exec-1] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user1
+2026-02-06 14:58:28.276 [http-nio-8080-exec-1] DEBUG com.example.springapp.controller.OrderController - Returned 3 orders for user: user1
+2026-02-06 14:58:30.905 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user3, role: USER, URI: /api/orders/my
+2026-02-06 14:58:30.905 [http-nio-8080-exec-7] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user3
+2026-02-06 14:58:30.905 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user3
+2026-02-06 14:58:30.909 [http-nio-8080-exec-7] DEBUG com.example.springapp.controller.OrderController - Returned 1 orders for user: user3
+2026-02-06 14:58:34.960 [http-nio-8080-exec-3] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user3, role: USER, URI: /api/orders/my
+2026-02-06 14:58:34.962 [http-nio-8080-exec-3] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user3
+2026-02-06 14:58:34.963 [http-nio-8080-exec-3] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user3
+2026-02-06 14:58:34.979 [http-nio-8080-exec-3] DEBUG com.example.springapp.controller.OrderController - Returned 1 orders for user: user3
+2026-02-06 14:58:52.258 [http-nio-8080-exec-8] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user3, role: USER, URI: /api/fooditems
+2026-02-06 14:58:52.259 [http-nio-8080-exec-8] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:58:52.259 [http-nio-8080-exec-8] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:58:52.260 [http-nio-8080-exec-8] DEBUG com.example.springapp.service.FoodItemService - Found 3 available food items
+2026-02-06 14:58:52.260 [http-nio-8080-exec-8] DEBUG c.example.springapp.controller.FoodItemController - Returned 3 available food items
+2026-02-06 14:58:52.270 [http-nio-8080-exec-10] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user3, role: USER, URI: /api/orders/my
+2026-02-06 14:58:52.271 [http-nio-8080-exec-10] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user3
+2026-02-06 14:58:52.272 [http-nio-8080-exec-10] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user3
+2026-02-06 14:58:52.281 [http-nio-8080-exec-10] DEBUG com.example.springapp.controller.OrderController - Returned 1 orders for user: user3
+2026-02-06 14:59:04.651 [http-nio-8080-exec-2] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user3, role: USER, URI: /api/orders
+2026-02-06 14:59:04.653 [http-nio-8080-exec-2] INFO  com.example.springapp.controller.OrderController - Order placed by user: user3, items count: 1
+2026-02-06 14:59:04.653 [http-nio-8080-exec-2] INFO  com.example.springapp.service.OrderService - Placing order for user: user3, with 1 items
+2026-02-06 14:59:04.657 [http-nio-8080-exec-2] INFO  com.example.springapp.service.OrderService - Order placed successfully - id: 5, total: 159.0, user: user3
+2026-02-06 14:59:04.658 [http-nio-8080-exec-2] INFO  com.example.springapp.controller.OrderController - Order created with id: 5, total: 159.0
+2026-02-06 14:59:06.686 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user3, role: USER, URI: /api/orders/my
+2026-02-06 14:59:06.687 [http-nio-8080-exec-7] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user3
+2026-02-06 14:59:06.687 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user3
+2026-02-06 14:59:06.689 [http-nio-8080-exec-7] DEBUG com.example.springapp.controller.OrderController - Returned 2 orders for user: user3
+2026-02-06 14:59:08.949 [http-nio-8080-exec-3] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user3, role: USER, URI: /api/fooditems
+2026-02-06 14:59:08.950 [http-nio-8080-exec-3] INFO  c.example.springapp.controller.FoodItemController - Fetching available food items
+2026-02-06 14:59:08.950 [http-nio-8080-exec-3] DEBUG com.example.springapp.service.FoodItemService - Fetching available food items from database
+2026-02-06 14:59:08.951 [http-nio-8080-exec-3] DEBUG com.example.springapp.service.FoodItemService - Found 3 available food items
+2026-02-06 14:59:08.951 [http-nio-8080-exec-3] DEBUG c.example.springapp.controller.FoodItemController - Returned 3 available food items
+2026-02-06 14:59:08.958 [http-nio-8080-exec-5] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user3, role: USER, URI: /api/orders/my
+2026-02-06 14:59:08.960 [http-nio-8080-exec-5] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user3
+2026-02-06 14:59:08.961 [http-nio-8080-exec-5] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user3
+2026-02-06 14:59:08.968 [http-nio-8080-exec-5] DEBUG com.example.springapp.controller.OrderController - Returned 2 orders for user: user3
+2026-02-06 14:59:20.175 [http-nio-8080-exec-6] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user3, role: USER, URI: /api/orders/my
+2026-02-06 14:59:20.179 [http-nio-8080-exec-6] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user3
+2026-02-06 14:59:20.180 [http-nio-8080-exec-6] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user3
+2026-02-06 14:59:20.193 [http-nio-8080-exec-6] DEBUG com.example.springapp.controller.OrderController - Returned 2 orders for user: user3
+2026-02-06 14:59:30.747 [http-nio-8080-exec-4] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:59:30.748 [http-nio-8080-exec-4] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:59:30.759 [http-nio-8080-exec-4] DEBUG com.example.springapp.controller.OrderController - Returned 5 total orders
+2026-02-06 14:59:38.715 [http-nio-8080-exec-1] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user3, role: USER, URI: /api/orders/my
+2026-02-06 14:59:38.716 [http-nio-8080-exec-1] INFO  com.example.springapp.controller.OrderController - Fetching orders for user: user3
+2026-02-06 14:59:38.717 [http-nio-8080-exec-1] DEBUG com.example.springapp.service.OrderService - Fetching orders for user: user3
+2026-02-06 14:59:38.717 [http-nio-8080-exec-1] DEBUG com.example.springapp.controller.OrderController - Returned 2 orders for user: user3
+2026-02-06 14:59:41.465 [http-nio-8080-exec-9] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: user3, role: USER, URI: /api/orders/5/cancel
+2026-02-06 14:59:41.465 [http-nio-8080-exec-9] INFO  com.example.springapp.controller.OrderController - User user3 cancelling order id: 5
+2026-02-06 14:59:41.465 [http-nio-8080-exec-9] INFO  com.example.springapp.service.OrderService - User user3 attempting to cancel order 5
+2026-02-06 14:59:41.473 [http-nio-8080-exec-9] INFO  com.example.springapp.service.OrderService - Order 5 cancelled successfully by user user3
+2026-02-06 14:59:46.477 [http-nio-8080-exec-5] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:59:46.479 [http-nio-8080-exec-5] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:59:46.485 [http-nio-8080-exec-5] DEBUG com.example.springapp.controller.OrderController - Returned 5 total orders
+2026-02-06 14:59:49.678 [http-nio-8080-exec-8] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 14:59:49.679 [http-nio-8080-exec-8] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 14:59:49.688 [http-nio-8080-exec-10] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 14:59:49.689 [http-nio-8080-exec-10] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 14:59:49.689 [http-nio-8080-exec-10] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 14:59:49.695 [http-nio-8080-exec-8] DEBUG com.example.springapp.controller.OrderController - Returned 5 total orders
+2026-02-06 14:59:49.696 [http-nio-8080-exec-10] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 14:59:49.696 [http-nio-8080-exec-10] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 15:08:44.744 [http-nio-8080-exec-7] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/fooditems/all
+2026-02-06 15:08:44.747 [http-nio-8080-exec-7] INFO  c.example.springapp.controller.FoodItemController - Admin fetching all food items
+2026-02-06 15:08:44.747 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.FoodItemService - Fetching all food items from database
+2026-02-06 15:08:44.750 [http-nio-8080-exec-3] DEBUG c.example.springapp.config.JwtAuthenticationFilter - JWT authenticated - user: admin, role: ADMIN, URI: /api/orders/all
+2026-02-06 15:08:44.751 [http-nio-8080-exec-7] DEBUG com.example.springapp.service.FoodItemService - Found 4 total food items
+2026-02-06 15:08:44.751 [http-nio-8080-exec-7] DEBUG c.example.springapp.controller.FoodItemController - Returned 4 total food items
+2026-02-06 15:08:44.752 [http-nio-8080-exec-3] INFO  com.example.springapp.controller.OrderController - Admin fetching all orders
+2026-02-06 15:08:44.762 [http-nio-8080-exec-3] DEBUG com.example.springapp.controller.OrderController - Returned 5 total orders

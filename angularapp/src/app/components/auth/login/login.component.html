@@ -1,0 +1,21 @@
+
+<div class="auth-container">
+  <div class="auth-card">
+    <h2>Login</h2>
+    <div class="error-message" *ngIf="errorMessage">{{ errorMessage }}</div>
+    <form (ngSubmit)="onLogin()">
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" [(ngModel)]="loginRequest.username" name="username" required placeholder="Enter username">
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" [(ngModel)]="loginRequest.password" name="password" required placeholder="Enter password">
+      </div>
+      <button type="submit" [disabled]="loading" class="btn btn-primary">
+        {{ loading ? 'Logging in...' : 'Login' }}
+      </button>
+    </form>
+    <p class="auth-link">Don't have an account? <a routerLink="/register">Register here</a></p>
+  </div>
+</div>

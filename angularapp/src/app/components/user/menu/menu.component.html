@@ -1,0 +1,54 @@
+<div class="menu-container">
+  <h2>🍽️ Our Menu</h2>
+
+  <!-- Recommendations Section -->
+  <div class="recommendations-section" *ngIf="recommendedItems.length > 0">
+    <h3>⭐ Recommended for You</h3>
+    <p class="rec-subtitle">Based on your previous orders</p>
+    <div class="rec-grid">
+      <div class="rec-card" *ngFor="let item of recommendedItems">
+        <img [src]="item.imageUrl || 'https://via.placeholder.com/120x80?text=' + item.name" [alt]="item.name">
+        <div class="rec-info">
+          <span class="rec-name">{{ item.name }}</span>
+          <span class="rec-price">₹{{ item.price | number:'1.2-2' }}</span>
+        </div>
+        <button class="btn-add-small" (click)="addToCart(item)"
+                [class.added]="addedItemId === item.id">
+          {{ addedItemId === item.id ? '✓' : '+' }}
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="category-filters">
+    <button *ngFor="let cat of categories"
+            [class.active]="selectedCategory === cat"
+            (click)="filterByCategory(cat)"
+            class="filter-btn">
+      {{ cat }}
+    </button>
+  </div>
+
+  <div class="loading" *ngIf="loading">Loading menu...</div>
+
+  <div class="food-grid" *ngIf="!loading">
+    <div class="food-card" *ngFor="let item of filteredItems">
+      <div class="food-image">
+        <img [src]="item.imageUrl || 'https://via.placeholder.com/300x200?text=' + item.name" [alt]="item.name">
+      </div>
+      <div class="food-info">
+        <h3>{{ item.name }}</h3>
+        <p class="description">{{ item.description }}</p>
+        <span class="category-tag" *ngIf="item.category">{{ item.category }}</span>
+        <div class="food-footer">
+          <span class="price">₹{{ item.price | number:'1.2-2' }}</span>
+          <button class="btn-add-cart" (click)="addToCart(item)"
+                  [class.added]="addedItemId === item.id">
+            {{ addedItemId === item.id ? '✓ Added' : '+ Add to Cart' }}
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p *ngIf="!loading && filteredItems.length === 0" class="empty">No items available in this category.</p>
+</div>

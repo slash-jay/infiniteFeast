@@ -1,0 +1,31 @@
+<div class="auth-container">
+  <div class="auth-card">
+    <h2>Register</h2>
+    <div class="error-message" *ngIf="errorMessage">{{ errorMessage }}</div>
+    <form (ngSubmit)="onRegister()">
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" [(ngModel)]="registerRequest.username" name="username" required placeholder="Enter username">
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" [(ngModel)]="registerRequest.email" name="email" required placeholder="Enter email">
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" [(ngModel)]="registerRequest.password" name="password" required placeholder="Enter password (min 6 chars)">
+      </div>
+      <div class="form-group">
+        <label for="role">Role</label>
+        <select id="role" [(ngModel)]="registerRequest.role" name="role">
+          <option value="USER">User</option>
+          <option value="ADMIN">Admin</option>
+        </select>
+      </div>
+      <button type="submit" [disabled]="loading" class="btn btn-primary">
+        {{ loading ? 'Registering...' : 'Register' }}
+      </button>
+    </form>
+    <p class="auth-link">Already have an account? <a routerLink="/login">Login here</a></p>
+  </div>
+</div>

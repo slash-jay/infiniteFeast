@@ -1,0 +1,46 @@
+<div class="form-container">
+  <div class="form-card">
+    <h2>{{ isEditMode ? 'Edit Food Item' : 'Add New Food Item' }}</h2>
+    <div class="error-message" *ngIf="errorMessage">{{ errorMessage }}</div>
+    <div class="success-message" *ngIf="successMessage">{{ successMessage }}</div>
+    <form (ngSubmit)="onSubmit()">
+      <div class="form-group">
+        <label for="name">Name *</label>
+        <input type="text" id="name" [(ngModel)]="foodItem.name" name="name" required placeholder="e.g., Butter Chicken">
+      </div>
+      <div class="form-group">
+        <label for="description">Description</label>
+        <textarea id="description" [(ngModel)]="foodItem.description" name="description" rows="3" placeholder="Brief description of the dish"></textarea>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="price">Price (₹) *</label>
+          <input type="number" id="price" [(ngModel)]="foodItem.price" name="price" required min="1" placeholder="0.00">
+        </div>
+        <div class="form-group">
+          <label for="category">Category</label>
+          <select id="category" [(ngModel)]="foodItem.category" name="category">
+            <option value="">Select category</option>
+            <option *ngFor="let cat of categories" [value]="cat">{{ cat }}</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="imageUrl">Image URL</label>
+        <input type="text" id="imageUrl" [(ngModel)]="foodItem.imageUrl" name="imageUrl" placeholder="https://example.com/image.jpg">
+      </div>
+      <div class="form-group checkbox-group">
+        <label>
+          <input type="checkbox" [(ngModel)]="foodItem.available" name="available">
+          Available for ordering
+        </label>
+      </div>
+      <div class="form-actions">
+        <button type="submit" [disabled]="loading" class="btn-primary">
+          {{ loading ? 'Saving...' : (isEditMode ? 'Update' : 'Add Food Item') }}
+        </button>
+        <button type="button" class="btn-cancel" (click)="router.navigate(['/admin/dashboard'])">Cancel</button>
+      </div>
+    </form>
+  </div>
+</div>
